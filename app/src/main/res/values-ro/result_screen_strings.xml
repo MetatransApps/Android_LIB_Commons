@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Timp</string>
+    <string name="label_incorrect">Greșite</string>
+    <string name="label_correct">Corecte</string>
+    <string name="label_best">Cel mai bun</string>
+    <string name="label_your">Ultimul</string>
+    <string name="label_result_outcome">Rezultat</string>
+    <string name="label_result_status_newrecord">Record nou</string>
+    <string name="label_result_status_allcorrect">Toate corecte</string>
+    <string name="label_result_status_youfinished">Finalizat</string>
+    <string name="label_result_info">Rezultate salvate pe acest dispozitiv</string>
+
+</resources>

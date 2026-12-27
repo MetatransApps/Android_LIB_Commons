@@ -7,51 +7,51 @@
     <string name="achievement">Logro</string>
     
     <string name="achievements_alert_title">¡Felicidades!</string>
-    <string name="achievements_alert_message">Logro Victoria</string>
-    <string name="achievements_button_close">Cerca</string>
+    <string name="achievements_alert_message">Has conseguido un logro</string>
+    <string name="achievements_button_close">Cerrar</string>
     <string name="achievements_button_showme">Muéstrame</string>
     
     <string name="achievements_hidden_title">Oculto</string>
-    <string name="achievements_locked_title">Concluido</string>
-    <string name="achievements_locked_desc">Este logro no ha desbloqueado</string>
+    <string name="achievements_locked_title">Bloqueado</string>
+    <string name="achievements_locked_desc">Este logro aún no está desbloqueado</string>
     
-    <string name="achievements_current_game_inprogress">Juego actual aún no ha terminado &#8230;</string>
+    <string name="achievements_current_game_inprogress">La partida actual aún no ha terminado &#8230;</string>
     
     <string name="levels">Niveles</string>
     <string name="level">Nivel</string>
     <string name="make">Hacer</string>
     <string name="or">o</string>
-    <string name="unlock_level_1">Como desbloquear</string>
+    <string name="unlock_level_1">Cómo desbloquear</string>
     <string name="unlock_level_2">Recoge 3 estrellas en el nivel</string>
-    <string name="unlock_level_3">Еsperar</string>
+    <string name="unlock_level_3">Esperar</string>
     
-    <string name="menu_rate_review_upgrades_title">Evaluar, Revisar, Actualizaciones</string>
-    <string name="menu_checkforupdates_title">Buscar Аctualizaciones</string>
-    <string name="menu_checkforupdates_desc">Aplicación Abrir Página</string>
+    <string name="menu_rate_review_upgrades_title">Valorar, Reseñar, Mejoras</string>
+    <string name="menu_checkforupdates_title">Buscar actualizaciones</string>
+    <string name="menu_checkforupdates_desc">Abrir la página de la aplicación</string>
     
-    <string name="new_game_fulltext">Nuevo Juego</string>
-    <string name="button_back">Espalda</string>
+    <string name="new_game_fulltext">Nueva partida</string>
+    <string name="button_back">Atrás</string>
     <string name="label_mode">Modo</string>
 
     <string name="new_stopads_title">Ver un vídeo</string>
     <string name="new_stopads_desc">Detener anuncios por un tiempo, si los hay (Beta)</string>
 
     <string name="social_play_services_error">Servicios de Google Play no están disponibles.</string>
-    <string name="social_close">Cerca</string>
+    <string name="social_close">Cerrar</string>
     
     <string name="social_invite_invitationto">Invitación a</string>
     <string name="social_invite_isprettycool">es muy bueno.</string>
     <string name="social_invite_checkitout">Échale un vistazo.</string>
-    <string name="social_invite_checkitout_ongps">Compruébelo usted mismo en Google Play Games.</string>
-    <string name="social_invite_beatmyscore">A ver si puedes vencer a mi cuenta!</string>
+    <string name="social_invite_checkitout_ongps">Échale un vistazo en Google Play Games.</string>
+    <string name="social_invite_beatmyscore">¡A ver si puedes superar mi puntuación!</string>
     
     <string name="label_noconnection">Sin conexión</string>
-    <string name="label_notsignedin">Firmado Salida</string>
-    <string name="label_connecting">Conexión &#8230;</string>
+    <string name="label_notsignedin">Sesión cerrada</string>
+    <string name="label_connecting">Conectando &#8230;</string>
     <string name="label_welcome">Bienvenida</string>
-    <string name="label_leaderboards_not_available">Tablas de clasificación no están conectados. SignIn requiere.</string>
+    <string name="label_leaderboards_not_available">Las clasificaciones no están conectadas. Inicia sesión.</string>
     
-    <string name="label_invite">Invita Amigos</string>
+    <string name="label_invite">Invitar</string>
     <string name="label_moregames">Más Juegos</string>
     <string name="label_installed">Instalado</string>
     
@@ -62,32 +62,32 @@
 
     <string name="app_cafk_name">Ajedrez de Niños a Grandes Maestros</string>
     <string name="app_cafk_name_paid">Ajedrez de Niños a Grandes Maestros</string>
-	<string name="app_cafk_advertising1">Juega al Ajedrez y Aprende y Diviértete</string>
+	<string name="app_cafk_advertising1">Juega al Ajedrez y Aprende. Diviértete</string>
 	<string name="app_cafk_advertising2">De Jardín de Infancia a Gran Maestro de ajedrez</string>
 
 	<string name="app_bagaturchess_name">Motor de Ajedrez Bagatur</string>
     <string name="app_bagaturchess_name_paid">Motor de Ajedrez Bagatur</string>
-	<string name="app_bagaturchess_advertising1">Ajedrez Sin Conexión con 16 Niveles</string>
+	<string name="app_bagaturchess_advertising1">Ajedrez Sin Conexión con 16 Niveles de Fuerza</string>
 	<string name="app_bagaturchess_advertising2">Juega al Ajedrez con Bagatur AI</string>
 
 	<string name="app_mafk_name">Matemáticas de Jardín de Infantes a cuarto grado</string>
 	<string name="app_mafk_name_paid">Matemáticas de Jardín de Infantes a cuarto grado</string>
-	<string name="app_mafk_advertising1">Juego Examen y Aprender</string>
-	<string name="app_mafk_advertising2">Contar, Formas, Aritmética, Filas</string>
+	<string name="app_mafk_advertising1">Juega, Practica y Aprende</string>
+	<string name="app_mafk_advertising2">Contar, Formas, Aritmética, Series</string>
 	
 	<string name="app_ec_name">Prueba de Desafío del Efecto Stroop</string>
 	<string name="app_ec_name_paid">Prueba de Desafío del Efecto Stroop</string>
 	<string name="app_ec_advertising1">Juega con Colores y Palabras</string>
-	<string name="app_ec_advertising2">Demuestra para ti el Efecto Stroop</string>
+	<string name="app_ec_advertising2">Te Demuestra el Efecto Stroop</string>
 	
 	<string name="app_mos_name">El Laberinto de la Ardilla 2D</string>
 	<string name="app_mos_name_paid">El Laberinto de la Ardilla 2D (Sin Anuncios)</string>
-	<string name="app_mos_advertising1">Escapar del Ardilla</string>
+	<string name="app_mos_advertising1">Ayuda a la Ardilla</string>
 	<string name="app_mos_advertising2">Laberinto diferente cada vez</string>
 
     <string name="app_mod_name">El Laberinto de los Dinosaurios 2D</string>
     <string name="app_mod_name_paid">El Laberinto de los Dinosaurios 2D (Sin Anuncios)</string>
-    <string name="app_mod_advertising1">Escapar del Dinosaurio</string>
+    <string name="app_mod_advertising1">Ayuda al Dinosaurio</string>
     <string name="app_mod_advertising2">Laberinto diferente cada vez</string>
 
 	<string name="app_stb_name">Tirador de Globos sin Parar</string>
@@ -113,10 +113,12 @@
     <string name="app_chessboardscanner_name">Escáner de Posición de Ajedrez</string>
     <string name="app_chessboardscanner_name_paid">Escáner de Posición de Ajedrez</string>
     <string name="app_chessboardscanner_advertising1">Aplicación que Escanea y Analiza Tableros 2D</string>
-    <string name="app_chessboardscanner_advertising2">Capture desde otras Pantallas y Analice</string>
+    <string name="app_chessboardscanner_advertising2">Captura otras Pantallas y Analiza</string>
+    <string name="app_words_de_for_bg_advertising1">Para hablantes de búlgaro: enriquece tu memoria pasiva</string>
+    <string name="app_words_de_for_bg_advertising2">Para hablantes de búlgaro: refuerza con la práctica jugando</string>
 
-    <string name="loading">Loading &#8230;</string>
-    <string name="button_start">Comienzo</string>
+    <string name="loading">Cargando &#8230;</string>
+    <string name="button_start">Empezar</string>
     
     <string name="scores">Puntajes</string>
     <string name="results">Resultados</string>
@@ -126,22 +128,22 @@
     <string name="playwithme">Juega conmigo</string>
     
     <string name="button_menu">Menú</string>
-    <string name="button_undo">Espalda</string>
+    <string name="button_undo">Deshacer</string>
 	<string name="button_info">Info</string>
     <string name="message_noinfo">Sin información</string>
-    <string name="message_nomoveinfoyet">Sin información</string>
+    <string name="message_nomoveinfoyet">Aún no hay información de la jugada</string>
     
-    <string name="help">Ayudar</string>
+    <string name="help">Ayuda</string>
     <string name="about">Acerca de</string>
     <string name="new_game">Nuevo</string>
-    <string name="rate">Descrito</string>
-    <string name="like">Likes</string>
+    <string name="rate">Valorar</string>
+    <string name="like">Me gusta</string>
 
-    <string name="home">Hogar</string>
+    <string name="home">Inicio</string>
 
     <string name="sound">Sonido</string>
     <string name="silent">Silencioso</string>
-    <string name="on">En</string>
+    <string name="on">Activado</string>
 
     <string name="melody_title">Melodía</string>
     <string name="melody_none">Ninguna</string>
@@ -157,14 +159,14 @@
     <string name="company_home_online">Sitio web de la Empresa</string>
     <string name="company_home_offline">Sitio web de la Empresa - Desconectado</string>
     <string name="buy_title">Versión de Pago</string>
-    <string name="buy_desc">No Publicidad</string>
+    <string name="buy_desc">Sin anuncios</string>
     
     <string name="alert_title">Advertencia antes de la acción</string>
-    <string name="alert_message_newgame">Nuevo juego?</string>
-    <string name="alert_message_newmove">¿Quieres anular la secuencia actual de movimientos a partir del movimiento actual?</string>
+    <string name="alert_message_newgame">¿Nueva partida?</string>
+    <string name="alert_message_newmove">¿Quieres sobrescribir la secuencia actual de jugadas a partir de la jugada actual?</string>
 
     <string name="alert_message_rateapp_needs_review">La aplicación necesita tu calificación</string>
-    <string name="alert_message_rateapp_long_text">\n¿Califica la aplicación ahora?
+    <string name="alert_message_rateapp_long_text">\n¿Calificar la aplicación ahora?
         \n\nEsta aplicación necesita una calificación justa en la tienda de aplicaciones para poder competir con las otras aplicaciones.
         \n\nLo has usado por un tiempo y podrías dar una calificación válida, sin importar si son 5 estrellas o no.
         \n\n¡Gracias por tus comentarios!
@@ -174,35 +176,35 @@
     <string name="not_now">Ahora no</string>
 
     <string name="alert_message_lower_difficulty">La dificultad se reducirá</string>
-    <string name="alert_message_notenoughmemory">Hace falta memoria</string>
+    <string name="alert_message_notenoughmemory">No hay suficiente memoria</string>
     <string name="alert_message_lowmemory">Menos memoria que la recomendada</string>
-    <string name="yes">Que</string>
+    <string name="yes">Sí</string>
     <string name="no">No</string>
-    <string name="ok">Bien</string>
+    <string name="ok">Aceptar</string>
     <string name="megabytes">MB</string>
-    <string name="exit">Salida</string>
+    <string name="exit">Salir</string>
     <string name="label_continue">Continuar</string>
     
-    <string name="alert_message_eula">Condiciones del servicio</string>
+    <string name="alert_message_eula">Acuerdo de licencia</string>
     <string name="eula_open">Leer</string>
-    <string name="agree">Convenido</string>
-    <string name="disagree">No está de acuerdo</string>
+    <string name="agree">Acepto</string>
+    <string name="disagree">No acepto</string>
     
-    <string name="alert_message_exit">Salga de la aplicación?</string>
+    <string name="alert_message_exit">¿Salir de la aplicación?</string>
     
-    <string name="label_current">Corriente</string>
+    <string name="label_current">Actual</string>
         
     <string name="menu_main">Menú Principal</string>
 
     <string name="menu_colour_scheme">Colores</string>
-    <string name="colour_scheme">Seleccione un color</string>
+    <string name="colour_scheme">Selección de colores</string>
     <string name="colour_scheme_blue_dove">Paloma azul</string>
-    <string name="colour_scheme_blue_petrol">Gas azul</string>
-    <string name="colour_scheme_green_warm">Warm verde</string>
-    <string name="colour_scheme_green_cool">Cold Green</string>
-    <string name="colour_scheme_red_warm">Warm Red</string>
-    <string name="colour_scheme_red_cool">Red fría</string>
-    <string name="colour_scheme_violet_mauve">Violeta</string>
+    <string name="colour_scheme_blue_petrol">Azul petróleo</string>
+    <string name="colour_scheme_green_warm">Verde cálido</string>
+    <string name="colour_scheme_green_cool">Verde frío</string>
+    <string name="colour_scheme_red_warm">Rojo cálido</string>
+    <string name="colour_scheme_red_cool">Rojo frío</string>
+    <string name="colour_scheme_violet_mauve">Violeta malva</string>
     <string name="colour_scheme_gray">Gris</string>
     <string name="colour_scheme_brown">Marrón</string>
     <string name="colour_scheme_blue_sky_on_gray">Cielo Azul sobre gris</string>
@@ -230,21 +232,21 @@
     <string name="menu_difficulty_19">Nivel 19</string>
     <string name="menu_difficulty_20">Nivel 20</string>
     
-    <string name="achievement_title_invite_3_friends">Invite a 3 amigos</string>
+    <string name="achievement_title_invite_3_friends">Invita a 3 amigos</string>
     <string name="achievement_title_stop_pieces">Detener las imágenes en movimiento</string>
     <string name="achievement_title_change_colours">Prueba los colores</string>
     <string name="achievement_title_change_mode">Prueba los modos de juego</string>
-    <string name="achievement_title_read_help">Lea el manual</string>
-    <string name="achievement_title_change_difficulty">Experimente con dificultad</string>
+    <string name="achievement_title_read_help">Lee el manual de ayuda</string>
+    <string name="achievement_title_change_difficulty">Experimenta con la dificultad</string>
     
-    <string name="achievement_desc_invite_3_friends">Usted compartió el juego con tus amigos</string>
-	<string name="achievement_desc_stop_pieces">Dejaste de las imágenes en movimiento</string>
-    <string name="achievement_desc_change_colours">Ha intentado los colores</string>
-    <string name="achievement_desc_change_mode">Ha intentado los modos de juego</string>
-    <string name="achievement_desc_read_help">Usted es consciente de todo el potencial</string>
-    <string name="achievement_desc_change_difficulty">Intenta diferente dificultad del juego</string>
+    <string name="achievement_desc_invite_3_friends">Compartiste el juego con tus amigos</string>
+	<string name="achievement_desc_stop_pieces">Detuviste las imágenes en movimiento</string>
+    <string name="achievement_desc_change_colours">Probaste los colores</string>
+    <string name="achievement_desc_change_mode">Probaste los modos de juego</string>
+    <string name="achievement_desc_read_help">Conoces todas las posibilidades</string>
+    <string name="achievement_desc_change_difficulty">Probaste distintos niveles de dificultad</string>
     
-    <string name="menu_privacy">Intimidad</string>
+    <string name="menu_privacy">Política de privacidad</string>
     <string name="menu_eula">Contrato de licencia</string>
     
 </resources>

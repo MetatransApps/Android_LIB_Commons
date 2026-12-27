@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">زمان</string>
+    <string name="label_incorrect">نادرست</string>
+    <string name="label_correct">درست</string>
+    <string name="label_best">بهترین</string>
+    <string name="label_your">آخرین</string>
+    <string name="label_result_outcome">نتیجه</string>
+    <string name="label_result_status_newrecord">رکورد جدید</string>
+    <string name="label_result_status_allcorrect">همه درست</string>
+    <string name="label_result_status_youfinished">تمام شد</string>
+    <string name="label_result_info">نتایج در این دستگاه ذخیره شد</string>
+
+</resources>

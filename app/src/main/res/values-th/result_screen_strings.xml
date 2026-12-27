@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">เวลา</string>
+    <string name="label_incorrect">ผิด</string>
+    <string name="label_correct">ถูก</string>
+    <string name="label_best">ดีที่สุด</string>
+    <string name="label_your">ล่าสุด</string>
+    <string name="label_result_outcome">ผลลัพธ์</string>
+    <string name="label_result_status_newrecord">สถิติใหม่</string>
+    <string name="label_result_status_allcorrect">ถูกทั้งหมด</string>
+    <string name="label_result_status_youfinished">เสร็จสิ้น</string>
+    <string name="label_result_info">บันทึกผลลัพธ์ไว้ในอุปกรณ์นี้</string>
+
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Tijd</string>
+    <string name="label_incorrect">Fout</string>
+    <string name="label_correct">Goed</string>
+    <string name="label_best">Beste</string>
+    <string name="label_your">Laatste</string>
+    <string name="label_result_outcome">Uitslag</string>
+    <string name="label_result_status_newrecord">Nieuw record</string>
+    <string name="label_result_status_allcorrect">Alles goed</string>
+    <string name="label_result_status_youfinished">Voltooid</string>
+    <string name="label_result_info">Resultaten opgeslagen op dit apparaat</string>
+
+</resources>

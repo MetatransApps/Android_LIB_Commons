@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Tid</string>
+    <string name="label_incorrect">Forkert</string>
+    <string name="label_correct">Rigtigt</string>
+    <string name="label_best">Bedste</string>
+    <string name="label_your">Seneste</string>
+    <string name="label_result_outcome">Resultat</string>
+    <string name="label_result_status_newrecord">Ny rekord</string>
+    <string name="label_result_status_allcorrect">Alt rigtigt</string>
+    <string name="label_result_status_youfinished">Fuldført</string>
+    <string name="label_result_info">Resultater gemt på denne enhed</string>
+
+</resources>

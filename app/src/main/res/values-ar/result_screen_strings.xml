@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">الوقت</string>
+    <string name="label_incorrect">خطأ</string>
+    <string name="label_correct">صحيح</string>
+    <string name="label_best">الأفضل</string>
+    <string name="label_your">الأخير</string>
+    <string name="label_result_outcome">النتيجة</string>
+    <string name="label_result_status_newrecord">رقم قياسي جديد</string>
+    <string name="label_result_status_allcorrect">الكل صحيح</string>
+    <string name="label_result_status_youfinished">اكتمل</string>
+    <string name="label_result_info">النتائج محفوظة على هذا الجهاز</string>
+
+</resources>

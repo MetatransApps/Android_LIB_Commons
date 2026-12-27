@@ -49,7 +49,7 @@
     <string name="label_notsignedin">Излязохте</string>
     <string name="label_connecting">Свързване &#8230;</string>
     <string name="label_welcome">Добре дошли</string>
-    <string name="label_leaderboards_not_available">Leaderboards не са достъпни. Изискват вход.</string>
+    <string name="label_leaderboards_not_available">Класациите не са свързани. Изисква се вход.</string>
     
     <string name="label_invite">Покани</string>
     <string name="label_moregames">Още Игри</string>
@@ -73,12 +73,12 @@
 
 	<string name="app_mafk_name">Математика от Начало до Клас 4</string>
 	<string name="app_mafk_name_paid">Математика от Начало до Клас 4</string>
-	<string name="app_mafk_advertising1">Подходяща от Детската Градина</string>
+	<string name="app_mafk_advertising1">Играй, Упражнявай се и Учи</string>
 	<string name="app_mafk_advertising2">Броене, Форми, Аритметика, Редици</string>
 
 	<string name="app_ec_name">Струп Ефект Тест</string>
 	<string name="app_ec_name_paid">Струп Ефект Тест</string>
-	<string name="app_ec_advertising1">Играй Игра с Цветове и Думи</string>
+	<string name="app_ec_advertising1">Игра с Цветове и Думи</string>
 	<string name="app_ec_advertising2">Демонстрира за Вас Ефекта на Струп</string>
 
 	<string name="app_mos_name">Лабиринтът на Катерицата</string>
@@ -94,7 +94,7 @@
 	<string name="app_stb_name">Нонстоп Стрелба по Балони</string>
 	<string name="app_stb_name_paid">Нонстоп Стрелба по Балони</string>
 	<string name="app_stb_advertising1">Проста Игра за Деца и Възрастни</string>
-	<string name="app_stb_advertising2">Спукаите Летящите Балони</string>
+	<string name="app_stb_advertising2">Спукайте Летящите Балони</string>
 
 	<string name="app_gravity_name">Гравитационна Сила</string>
 	<string name="app_gravity_name_paid">Гравитационна Сила</string>
@@ -113,7 +113,7 @@
 
     <string name="app_chessboardscanner_name">Скенер на Шахматни Позиции</string>
     <string name="app_chessboardscanner_name_paid">Скенер на Шахматни Позиции</string>
-    <string name="app_chessboardscanner_advertising1">Приложение което Сканира 2D Дъска</string>
+    <string name="app_chessboardscanner_advertising1">Приложение, което Сканира и Анализира 2D Дъски</string>
     <string name="app_chessboardscanner_advertising2">Снимай Други Екрани и Анализирай</string>
 
     <string name="app_words_de_for_bg_name">Немски Думи за Българи</string>
@@ -132,7 +132,7 @@
     <string name="playwithme">Поиграй си с мен</string>
     
     <string name="button_menu">Меню</string>
-    <string name="button_undo">Назад</string>
+    <string name="button_undo">Отмени</string>
     <string name="button_info">Инфо</string>
     <string name="message_noinfo">Няма информация</string>
     <string name="message_nomoveinfoyet">Още няма информация за хода</string>
@@ -140,13 +140,13 @@
     <string name="help">Помощ</string>
     <string name="about">Относно</string>
     <string name="new_game">Нова</string>
-    <string name="rate">Окачестви</string>
+    <string name="rate">Оцени</string>
     <string name="like">Харесай</string>
 
     <string name="home">Начало</string>
 
     <string name="sound">Звук</string>
-    <string name="silent">Без</string>
+    <string name="silent">Без звук</string>
     <string name="on">Включен</string>
 
     <string name="melody_title">Мелодия</string>
@@ -203,7 +203,7 @@
     <string name="menu_colour_scheme">Цветове</string>
     <string name="colour_scheme">Избор На Цветове</string>
     <string name="colour_scheme_blue_dove">Син Гълъб</string>
-    <string name="colour_scheme_blue_petrol">Син Газ</string>
+    <string name="colour_scheme_blue_petrol">Петролено Синьо</string>
     <string name="colour_scheme_green_warm">Топъл Зелен</string>
     <string name="colour_scheme_green_cool">Студен Зелен</string>
     <string name="colour_scheme_red_warm">Топъл Червен</string>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Tid</string>
+    <string name="label_incorrect">Fel</string>
+    <string name="label_correct">Rätt</string>
+    <string name="label_best">Bästa</string>
+    <string name="label_your">Senaste</string>
+    <string name="label_result_outcome">Resultat</string>
+    <string name="label_result_status_newrecord">Nytt rekord</string>
+    <string name="label_result_status_allcorrect">Alla rätt</string>
+    <string name="label_result_status_youfinished">Klart</string>
+    <string name="label_result_info">Resultat sparade på den här enheten</string>
+
+</resources>

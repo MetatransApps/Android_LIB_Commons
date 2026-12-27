@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Aika</string>
+    <string name="label_incorrect">Väärin</string>
+    <string name="label_correct">Oikein</string>
+    <string name="label_best">Paras</string>
+    <string name="label_your">Viimeisin</string>
+    <string name="label_result_outcome">Tulos</string>
+    <string name="label_result_status_newrecord">Uusi ennätys</string>
+    <string name="label_result_status_allcorrect">Kaikki oikein</string>
+    <string name="label_result_status_youfinished">Valmis</string>
+    <string name="label_result_info">Tulokset tallennettu tälle laitteelle</string>
+
+</resources>

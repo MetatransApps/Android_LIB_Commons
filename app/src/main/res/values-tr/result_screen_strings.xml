@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Süre</string>
+    <string name="label_incorrect">Yanlış</string>
+    <string name="label_correct">Doğru</string>
+    <string name="label_best">En iyi</string>
+    <string name="label_your">Son</string>
+    <string name="label_result_outcome">Sonuç</string>
+    <string name="label_result_status_newrecord">Yeni rekor</string>
+    <string name="label_result_status_allcorrect">Hepsi doğru</string>
+    <string name="label_result_status_youfinished">Tamamlandı</string>
+    <string name="label_result_info">Sonuçlar bu cihazda kaydedildi</string>
+
+</resources>

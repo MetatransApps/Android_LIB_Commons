@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Tempo</string>
+    <string name="label_incorrect">Sbagliate</string>
+    <string name="label_correct">Corrette</string>
+    <string name="label_best">Migliore</string>
+    <string name="label_your">Ultimo</string>
+    <string name="label_result_outcome">Esito</string>
+    <string name="label_result_status_newrecord">Nuovo record</string>
+    <string name="label_result_status_allcorrect">Tutte corrette</string>
+    <string name="label_result_status_youfinished">Completato</string>
+    <string name="label_result_info">Risultati salvati su questo dispositivo</string>
+
+</resources>

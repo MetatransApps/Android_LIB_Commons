@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">时间</string>
+    <string name="label_incorrect">错误</string>
+    <string name="label_correct">正确</string>
+    <string name="label_best">最佳</string>
+    <string name="label_your">上次</string>
+    <string name="label_result_outcome">结果</string>
+    <string name="label_result_status_newrecord">新纪录</string>
+    <string name="label_result_status_allcorrect">全部正确</string>
+    <string name="label_result_status_youfinished">已完成</string>
+    <string name="label_result_info">结果已保存在此设备上</string>
+
+</resources>

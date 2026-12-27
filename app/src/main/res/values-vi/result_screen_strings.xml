@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Thời gian</string>
+    <string name="label_incorrect">Sai</string>
+    <string name="label_correct">Đúng</string>
+    <string name="label_best">Tốt nhất</string>
+    <string name="label_your">Gần nhất</string>
+    <string name="label_result_outcome">Kết quả chung</string>
+    <string name="label_result_status_newrecord">Kỷ lục mới</string>
+    <string name="label_result_status_allcorrect">Tất cả đều đúng</string>
+    <string name="label_result_status_youfinished">Hoàn thành</string>
+    <string name="label_result_info">Kết quả được lưu trên thiết bị này</string>
+
+</resources>

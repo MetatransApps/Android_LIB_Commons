@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">समय</string>
+    <string name="label_incorrect">गलत</string>
+    <string name="label_correct">सही</string>
+    <string name="label_best">सर्वश्रेष्ठ</string>
+    <string name="label_your">पिछला</string>
+    <string name="label_result_outcome">परिणाम</string>
+    <string name="label_result_status_newrecord">नया रिकॉर्ड</string>
+    <string name="label_result_status_allcorrect">सभी सही</string>
+    <string name="label_result_status_youfinished">पूरा हुआ</string>
+    <string name="label_result_info">नतीजे इस डिवाइस पर सेव किए गए</string>
+
+</resources>

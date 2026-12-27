@@ -6,10 +6,10 @@
     <string name="label_correct">Правильно</string>
     <string name="label_best">Лучший</string>
     <string name="label_your">Последний</string>
-    <string name="label_result_outcome">Выход</string>
+    <string name="label_result_outcome">Итог</string>
     <string name="label_result_status_newrecord">Новый Рекорд</string>
     <string name="label_result_status_allcorrect">Все Верно</string>
     <string name="label_result_status_youfinished">Вы Закончили</string>
-    <string name="label_result_info">Записанные результаты этого Устройства</string>
+    <string name="label_result_info">Результаты сохранены на этом устройстве</string>
     
 </resources>

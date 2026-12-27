@@ -7,8 +7,8 @@
     <string name="label_best">Mejor</string>
     <string name="label_your">Último</string>
     <string name="label_result_outcome">Resultado</string>
-    <string name="label_result_status_newrecord">Nuevo Registro</string>
-    <string name="label_result_status_allcorrect">Todo Correcta</string>
+    <string name="label_result_status_newrecord">Nuevo Récord</string>
+    <string name="label_result_status_allcorrect">Todo Correcto</string>
     <string name="label_result_status_youfinished">Has Terminado</string>
     <string name="label_result_info">Resultados guardados en este Dispositivo</string>
     

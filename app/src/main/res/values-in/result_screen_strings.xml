@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Waktu</string>
+    <string name="label_incorrect">Salah</string>
+    <string name="label_correct">Benar</string>
+    <string name="label_best">Terbaik</string>
+    <string name="label_your">Terakhir</string>
+    <string name="label_result_outcome">Hasil akhir</string>
+    <string name="label_result_status_newrecord">Rekor baru</string>
+    <string name="label_result_status_allcorrect">Semua benar</string>
+    <string name="label_result_status_youfinished">Selesai</string>
+    <string name="label_result_info">Hasil disimpan di perangkat ini</string>
+
+</resources>

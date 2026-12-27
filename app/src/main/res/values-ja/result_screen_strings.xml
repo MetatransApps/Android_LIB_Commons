@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">時間</string>
+    <string name="label_incorrect">不正解</string>
+    <string name="label_correct">正解</string>
+    <string name="label_best">ベスト</string>
+    <string name="label_your">前回</string>
+    <string name="label_result_outcome">結果</string>
+    <string name="label_result_status_newrecord">新記録</string>
+    <string name="label_result_status_allcorrect">全問正解</string>
+    <string name="label_result_status_youfinished">完了</string>
+    <string name="label_result_info">結果はこの端末に保存されています</string>
+
+</resources>

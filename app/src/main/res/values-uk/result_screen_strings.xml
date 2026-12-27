@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="label_time">Час</string>
+    <string name="label_incorrect">Неправильно</string>
+    <string name="label_correct">Правильно</string>
+    <string name="label_best">Найкращий</string>
+    <string name="label_your">Останній</string>
+    <string name="label_result_outcome">Підсумок</string>
+    <string name="label_result_status_newrecord">Новий рекорд</string>
+    <string name="label_result_status_allcorrect">Усе правильно</string>
+    <string name="label_result_status_youfinished">Завершено</string>
+    <string name="label_result_info">Результати збережено на цьому пристрої</string>
+
+</resources>
