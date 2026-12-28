@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Hoe ontgrendelen?</string>
+    <string name="unlock_level_collect_stars">Verzamel 3 sterren in level %1$d</string>
+    <string name="unlock_level_wait">Wacht %1$s</string>
+    <string name="social_invite_subject">Uitnodiging voor %1$s</string>
+    <string name="social_invite_message">%1$s is echt gaaf. Bekijk het eens.</string>
+    <string name="or">of</string>
+    <string name="youhave">Je hebt</string>
+    <string name="reward_earned">Beloning ontvangen</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Zet %1$d stap</item>
+        <item quantity="other">Zet %1$d stappen</item>
+    </plurals>
+
+</resources>

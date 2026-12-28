@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Як розблокувати?</string>
+    <string name="unlock_level_collect_stars">Зберіть 3 зірки на рівні %1$d</string>
+    <string name="unlock_level_wait">Зачекайте %1$s</string>
+    <string name="social_invite_subject">Запрошення до %1$s</string>
+    <string name="social_invite_message">%1$s — це круто. Спробуйте!</string>
+    <string name="or">або</string>
+    <string name="youhave">У вас</string>
+    <string name="reward_earned">Нагороду отримано</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Зробіть %1$d крок</item>
+        <item quantity="few">Зробіть %1$d кроки</item>
+        <item quantity="many">Зробіть %1$d кроків</item>
+        <item quantity="other">Зробіть %1$d кроку</item>
+    </plurals>
+
+</resources>

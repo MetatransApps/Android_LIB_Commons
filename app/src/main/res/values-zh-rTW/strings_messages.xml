@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">如何解鎖？</string>
+    <string name="unlock_level_collect_stars">在第%1$d關收集3顆星</string>
+    <string name="unlock_level_wait">等待%1$s</string>
+    <string name="social_invite_subject">邀請你體驗%1$s</string>
+    <string name="social_invite_message">%1$s非常酷，快來看看吧。</string>
+    <string name="or">或</string>
+    <string name="youhave">你有</string>
+    <string name="reward_earned">已獲得獎勵</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="other">走%1$d步</item>
+    </plurals>
+
+</resources>

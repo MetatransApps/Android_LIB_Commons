@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Hvordan låser man op?</string>
+    <string name="unlock_level_collect_stars">Saml 3 stjerner på bane %1$d</string>
+    <string name="unlock_level_wait">Vent %1$s</string>
+    <string name="social_invite_subject">Invitation til %1$s</string>
+    <string name="social_invite_message">%1$s er ret sejt. Tjek det ud.</string>
+    <string name="or">eller</string>
+    <string name="youhave">Du har</string>
+    <string name="reward_earned">Belønning modtaget</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Tag %1$d skridt</item>
+        <item quantity="other">Tag %1$d skridt</item>
+    </plurals>
+
+</resources>

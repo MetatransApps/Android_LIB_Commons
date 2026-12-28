@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">कैसे अनलॉक करें?</string>
+    <string name="unlock_level_collect_stars">लेवल %1$d में 3 सितारे इकट्ठा करें</string>
+    <string name="unlock_level_wait">%1$s प्रतीक्षा करें</string>
+    <string name="social_invite_subject">%1$s के लिए निमंत्रण</string>
+    <string name="social_invite_message">%1$s बहुत बढ़िया है। इसे आज़माएँ।</string>
+    <string name="or">या</string>
+    <string name="youhave">आपके पास</string>
+    <string name="reward_earned">इनाम मिल गया</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">%1$d कदम चलें</item>
+        <item quantity="other">%1$d कदम चलें</item>
+    </plurals>
+
+</resources>

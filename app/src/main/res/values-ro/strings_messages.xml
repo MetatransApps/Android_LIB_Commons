@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Cum deblochezi?</string>
+    <string name="unlock_level_collect_stars">Adună 3 stele în nivelul %1$d</string>
+    <string name="unlock_level_wait">Așteaptă %1$s</string>
+    <string name="social_invite_subject">Invitație la %1$s</string>
+    <string name="social_invite_message">%1$s este super. Încearcă-l!</string>
+    <string name="or">sau</string>
+    <string name="youhave">Ai</string>
+    <string name="reward_earned">Recompensă obținută</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Fă %1$d pas</item>
+        <item quantity="few">Fă %1$d pași</item>
+        <item quantity="other">Fă %1$d de pași</item>
+    </plurals>
+
+</resources>

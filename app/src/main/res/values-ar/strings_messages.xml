@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">كيف تفتح المستوى؟</string>
+    <string name="unlock_level_collect_stars">اجمع 3 نجوم في المستوى %1$d</string>
+    <string name="unlock_level_wait">انتظر %1$s</string>
+    <string name="social_invite_subject">دعوة إلى %1$s</string>
+    <string name="social_invite_message">%1$s رائع حقًا. جرّبه.</string>
+    <string name="or">أو</string>
+    <string name="youhave">لديك</string>
+    <string name="reward_earned">تم الحصول على المكافأة</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="zero">أنجز %1$d خطوة</item>
+        <item quantity="one">أنجز خطوة واحدة</item>
+        <item quantity="two">أنجز خطوتين</item>
+        <item quantity="few">أنجز %1$d خطوات</item>
+        <item quantity="many">أنجز %1$d خطوة</item>
+        <item quantity="other">أنجز %1$d خطوة</item>
+    </plurals>
+
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Wie freischalten?</string>
+    <string name="unlock_level_collect_stars">Sammle 3 Sterne in Level %1$d</string>
+    <string name="unlock_level_wait">Warte %1$s</string>
+    <string name="social_invite_subject">Einladung zu %1$s</string>
+    <string name="social_invite_message">%1$s ist richtig cool. Schau es dir an.</string>
+    <string name="or">oder</string>
+    <string name="youhave">Du hast</string>
+    <string name="reward_earned">Belohnung erhalten</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Mache %1$d Schritt</item>
+        <item quantity="other">Mache %1$d Schritte</item>
+    </plurals>
+
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Hur låser man upp?</string>
+    <string name="unlock_level_collect_stars">Samla 3 stjärnor på nivå %1$d</string>
+    <string name="unlock_level_wait">Vänta %1$s</string>
+    <string name="social_invite_subject">Inbjudan till %1$s</string>
+    <string name="social_invite_message">%1$s är riktigt coolt. Kolla in det.</string>
+    <string name="or">eller</string>
+    <string name="youhave">Du har</string>
+    <string name="reward_earned">Belöning mottagen</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Ta %1$d steg</item>
+        <item quantity="other">Ta %1$d steg</item>
+    </plurals>
+
+</resources>

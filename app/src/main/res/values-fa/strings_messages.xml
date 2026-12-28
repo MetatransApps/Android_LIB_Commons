@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">چگونه باز کنیم؟</string>
+    <string name="unlock_level_collect_stars">3 ستاره در مرحلهٔ %1$d جمع کنید</string>
+    <string name="unlock_level_wait">%1$s صبر کنید</string>
+    <string name="social_invite_subject">دعوت به %1$s</string>
+    <string name="social_invite_message">%1$s واقعاً جالب است. امتحانش کنید.</string>
+    <string name="or">یا</string>
+    <string name="youhave">شما دارید</string>
+    <string name="reward_earned">جایزه دریافت شد</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">%1$d قدم بردارید</item>
+        <item quantity="other">%1$d قدم بردارید</item>
+    </plurals>
+
+</resources>

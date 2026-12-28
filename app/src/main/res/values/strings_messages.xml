@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">How to unlock?</string>
+    <string name="unlock_level_collect_stars">Collect 3 stars in level %1$d</string>
+    <string name="unlock_level_wait">Wait %1$s</string>
+    <string name="social_invite_subject">Invitation to %1$s</string>
+    <string name="social_invite_message">%1$s is pretty cool. Check it out.</string>
+    <string name="reward_earned">Reward earned</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Make %1$d step</item>
+        <item quantity="other">Make %1$d steps</item>
+    </plurals>
+
+</resources>

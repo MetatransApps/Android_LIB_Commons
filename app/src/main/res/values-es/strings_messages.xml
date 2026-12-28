@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">¿Cómo desbloquear?</string>
+    <string name="unlock_level_collect_stars">Recoge 3 estrellas en el nivel %1$d</string>
+    <string name="unlock_level_wait">Espera %1$s</string>
+    <string name="social_invite_subject">Invitación a %1$s</string>
+    <string name="social_invite_message">%1$s es genial. Échale un vistazo.</string>
+    <string name="reward_earned">Recompensa obtenida</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Da %1$d paso</item>
+        <item quantity="many">Da %1$d pasos</item>
+        <item quantity="other">Da %1$d pasos</item>
+    </plurals>
+
+</resources>

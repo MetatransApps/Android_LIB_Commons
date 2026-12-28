@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Как да отключиш?</string>
+    <string name="unlock_level_collect_stars">Събери 3 звезди на ниво %1$d</string>
+    <string name="unlock_level_wait">Изчакай %1$s</string>
+    <string name="social_invite_subject">Покана за %1$s</string>
+    <string name="social_invite_message">%1$s е доста яко. Пробвай го.</string>
+    <string name="reward_earned">Наградата е получена</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Направи %1$d стъпка</item>
+        <item quantity="other">Направи %1$d стъпки</item>
+    </plurals>
+
+</resources>

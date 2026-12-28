@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Cara membuka?</string>
+    <string name="unlock_level_collect_stars">Kumpulkan 3 bintang di level %1$d</string>
+    <string name="unlock_level_wait">Tunggu %1$s</string>
+    <string name="social_invite_subject">Undangan ke %1$s</string>
+    <string name="social_invite_message">%1$s keren banget. Coba lihat.</string>
+    <string name="or">atau</string>
+    <string name="youhave">Anda punya</string>
+    <string name="reward_earned">Hadiah diperoleh</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="other">Lakukan %1$d langkah</item>
+    </plurals>
+
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Как разблокировать?</string>
+    <string name="unlock_level_collect_stars">Соберите 3 звезды в уровне %1$d</string>
+    <string name="unlock_level_wait">Подождите %1$s</string>
+    <string name="social_invite_subject">Приглашение в %1$s</string>
+    <string name="social_invite_message">%1$s — это здорово. Попробуйте!</string>
+    <string name="reward_earned">Награда получена</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Сделайте %1$d шаг</item>
+        <item quantity="few">Сделайте %1$d шага</item>
+        <item quantity="many">Сделайте %1$d шагов</item>
+        <item quantity="other">Сделайте %1$d шага</item>
+    </plurals>
+
+</resources>

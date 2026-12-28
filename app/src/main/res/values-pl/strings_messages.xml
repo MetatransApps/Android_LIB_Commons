@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Jak odblokować?</string>
+    <string name="unlock_level_collect_stars">Zbierz 3 gwiazdki na poziomie %1$d</string>
+    <string name="unlock_level_wait">Poczekaj %1$s</string>
+    <string name="social_invite_subject">Zaproszenie do %1$s</string>
+    <string name="social_invite_message">%1$s jest naprawdę fajne. Sprawdź!</string>
+    <string name="or">lub</string>
+    <string name="youhave">Masz</string>
+    <string name="reward_earned">Nagroda zdobyta</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">Zrób %1$d krok</item>
+        <item quantity="few">Zrób %1$d kroki</item>
+        <item quantity="many">Zrób %1$d kroków</item>
+        <item quantity="other">Zrób %1$d kroku</item>
+    </plurals>
+
+</resources>

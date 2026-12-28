@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">ロックを解除するには？</string>
+    <string name="unlock_level_collect_stars">レベル%1$dで星を3つ集める</string>
+    <string name="unlock_level_wait">%1$s待つ</string>
+    <string name="social_invite_subject">%1$sへの招待</string>
+    <string name="social_invite_message">%1$sはかなりクールです。ぜひチェックしてみてください。</string>
+    <string name="or">または</string>
+    <string name="youhave">現在の</string>
+    <string name="reward_earned">報酬を獲得しました</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="other">%1$d歩進む</item>
+    </plurals>
+
+</resources>

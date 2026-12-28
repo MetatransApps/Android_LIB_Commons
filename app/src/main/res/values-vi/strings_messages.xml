@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Cách mở khóa?</string>
+    <string name="unlock_level_collect_stars">Thu thập 3 ngôi sao ở màn %1$d</string>
+    <string name="unlock_level_wait">Chờ %1$s</string>
+    <string name="social_invite_subject">Lời mời dùng %1$s</string>
+    <string name="social_invite_message">%1$s rất tuyệt. Hãy thử xem.</string>
+    <string name="or">hoặc</string>
+    <string name="youhave">Bạn có</string>
+    <string name="reward_earned">Đã nhận phần thưởng</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="other">Đi %1$d bước</item>
+    </plurals>
+
+</resources>

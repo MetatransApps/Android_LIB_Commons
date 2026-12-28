@@ -133,11 +133,7 @@ public class SocialProvider_Dummy implements ISocialProvider {
 			}
 
 
-			String message = app.getString(app.getApp_Me().getName())
-					+ " "
-					+ app.getString(R.string.social_invite_isprettycool)
-					+ " "
-					+ app.getString(R.string.social_invite_checkitout)
+			String message = app.getString(R.string.social_invite_message, app.getString(app.getApp_Me().getName()))
 					//+ "\r\n"
 					+ "\r\n"
 					+ Uri.parse(app.getApp_Me().getMarketURL())
@@ -148,9 +144,7 @@ public class SocialProvider_Dummy implements ISocialProvider {
 			shareIntent.setType("text/plain");
 			
 			shareIntent.putExtra(Intent.EXTRA_SUBJECT,
-					app.getString(R.string.social_invite_invitationto)
-					+ " "
-					+ app.getString(app.getApp_Me().getName()));
+					app.getString(R.string.social_invite_subject, app.getString(app.getApp_Me().getName())));
 			
 			shareIntent.putExtra(Intent.EXTRA_TEXT, message);
 			

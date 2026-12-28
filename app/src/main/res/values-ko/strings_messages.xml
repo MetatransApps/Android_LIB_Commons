@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">잠금 해제 방법은?</string>
+    <string name="unlock_level_collect_stars">레벨 %1$d에서 별 3개 모으기</string>
+    <string name="unlock_level_wait">%1$s 기다리기</string>
+    <string name="social_invite_subject">%1$s 초대</string>
+    <string name="social_invite_message">%1$s 정말 멋져요. 한번 확인해 보세요.</string>
+    <string name="or">또는</string>
+    <string name="youhave">보유한</string>
+    <string name="reward_earned">보상을 받았습니다</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="other">%1$d걸음 이동하기</item>
+    </plurals>
+
+</resources>

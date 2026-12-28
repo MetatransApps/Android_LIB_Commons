@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="unlock_level_question">Nasıl açılır?</string>
+    <string name="unlock_level_collect_stars">%1$d. seviyede 3 yıldız topla</string>
+    <string name="unlock_level_wait">%1$s bekle</string>
+    <string name="social_invite_subject">%1$s daveti</string>
+    <string name="social_invite_message">%1$s gerçekten harika. Bir göz at.</string>
+    <string name="or">veya</string>
+    <string name="youhave">Sahip olduğun</string>
+    <string name="reward_earned">Ödül kazanıldı</string>
+
+    <plurals name="achievement_make_steps">
+        <item quantity="one">%1$d adım at</item>
+        <item quantity="other">%1$d adım at</item>
+    </plurals>
+
+</resources>
