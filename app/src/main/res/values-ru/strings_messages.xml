@@ -2,7 +2,7 @@
 <resources>
 
     <string name="unlock_level_question">Как разблокировать?</string>
-    <string name="unlock_level_collect_stars">Соберите 3 звезды в уровне %1$d</string>
+    <string name="unlock_level_collect_stars">Соберите 3 звезды на уровне %1$d</string>
     <string name="unlock_level_wait">Подождите %1$s</string>
     <string name="social_invite_subject">Приглашение в %1$s</string>
     <string name="social_invite_message">%1$s — это здорово. Попробуйте!</string>

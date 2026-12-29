@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Trage în baloanele zburătoare</string>
     <string name="app_gravity_advertising1">Joacă-te cu orbitele asteroizilor</string>
     <string name="app_gravity_advertising2">Demonstrează gravitația în spațiu</string>
-    <string name="app_wisconsin_advertising1">Psihologie și test psihologic</string>
+    <string name="app_wisconsin_advertising1">Sortarea cărților și flexibilitate mentală</string>
     <string name="app_wisconsin_advertising2">Joacă cu cărțile Wisconsin</string>
-    <string name="app_mind_adaptivity_advertising1">Psihologie și test psihologic</string>
+    <string name="app_mind_adaptivity_advertising1">Sortarea cărților și flexibilitate mentală</string>
     <string name="app_mind_adaptivity_advertising2">Joacă cu cărțile Mind Adaptivity</string>
     <string name="app_chessboardscanner_advertising1">Aplicație care scanează și analizează table 2D</string>
     <string name="app_chessboardscanner_advertising2">Capturează de pe alte ecrane și analizează</string>
-    <string name="app_words_de_for_bg_advertising1">Pentru vorbitorii de bulgară: îmbogățește memoria pasivă</string>
-    <string name="app_words_de_for_bg_advertising2">Pentru vorbitorii de bulgară: consolidează prin joc</string>
+    <string name="app_words_de_for_bg_advertising1">Pentru vorbitori de bulgară: extinde vocabularul german</string>
+    <string name="app_words_de_for_bg_advertising2">Exersează cuvinte germane prin joc</string>
     <string name="loading">Se încarcă &#8230;</string>
     <string name="button_start">Începe</string>
     <string name="scores">Scoruri</string>
@@ -171,5 +171,28 @@
     <string name="achievement_desc_change_difficulty">Ai încercat diferite niveluri de dificultate</string>
     <string name="menu_privacy">Politica de confidențialitate</string>
     <string name="menu_eula">Acord de licență</string>
+    <string name="achievements_toast_new_achievement">Realizare nouă: %1$s</string>
+    <string name="share_via">Distribuie prin</string>
+    <string name="ads_toast_loading_ad">Se încarcă reclama … te rugăm să aștepți.</string>
+    <string name="unlock_wait_days_hours">%1$s și %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d zi</item>
+        <item quantity="few">%1$d zile</item>
+        <item quantity="other">%1$d de zile</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d oră</item>
+        <item quantity="few">%1$d ore</item>
+        <item quantity="other">%1$d de ore</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d punct</item>
+        <item quantity="few">%1$d puncte</item>
+        <item quantity="other">%1$d de puncte</item>
+    </plurals>
+    <string name="label_current_value">Curent: %1$s</string>
+    <string name="level_number">Nivelul %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

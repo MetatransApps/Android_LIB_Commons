@@ -5,7 +5,7 @@
     <string name="unlock_level_collect_stars">اجمع 3 نجوم في المستوى %1$d</string>
     <string name="unlock_level_wait">انتظر %1$s</string>
     <string name="social_invite_subject">دعوة إلى %1$s</string>
-    <string name="social_invite_message">%1$s رائع حقًا. جرّبه.</string>
+    <string name="social_invite_message">تطبيق %1$s رائع حقًا. جرّبه.</string>
     <string name="or">أو</string>
     <string name="youhave">لديك</string>
     <string name="reward_earned">تم الحصول على المكافأة</string>

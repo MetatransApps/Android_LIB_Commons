@@ -168,9 +168,10 @@ public class AchievementsProvider_Base implements IAchievementsProvider {
 			int singlescores = context.getResources().getInteger(cfg.getScores());
 			int cur_scores = (Math.min(count, maxcount) * singlescores);
 			
-			description = Math.min(count, maxcount) + " / " + maxcount
-					+ "  (" + Math.min(count, maxcount) + " * " + singlescores +" " + context.getString(R.string.scores).toLowerCase()
-					+ " = " + cur_scores + " " + context.getString(R.string.scores).toLowerCase() + ")";
+			//Localization: complete formatted resource with plurals instead of concatenation and locale-less toLowerCase()
+			description = context.getString(R.string.achievements_progress_points, Math.min(count, maxcount), maxcount,
+					context.getResources().getQuantityString(R.plurals.achievements_points, singlescores, singlescores),
+					context.getResources().getQuantityString(R.plurals.achievements_points, cur_scores, cur_scores));
 			
 			
 			Drawable drawable = BitmapUtils.createDrawable(context, bitmap);

@@ -7,9 +7,9 @@
     <string name="label_best">Лучший</string>
     <string name="label_your">Последний</string>
     <string name="label_result_outcome">Итог</string>
-    <string name="label_result_status_newrecord">Новый Рекорд</string>
-    <string name="label_result_status_allcorrect">Все Верно</string>
-    <string name="label_result_status_youfinished">Вы Закончили</string>
+    <string name="label_result_status_newrecord">Новый рекорд</string>
+    <string name="label_result_status_allcorrect">Всё верно</string>
+    <string name="label_result_status_youfinished">Вы закончили</string>
     <string name="label_result_info">Результаты сохранены на этом устройстве</string>
     
 </resources>

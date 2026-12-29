@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">بادکنک‌های پرنده را بزن</string>
     <string name="app_gravity_advertising1">با مدار سیارک‌ها بازی کن</string>
     <string name="app_gravity_advertising2">گرانش را در فضا نشان می‌دهد</string>
-    <string name="app_wisconsin_advertising1">روان‌شناسی و آزمون روان‌شناختی</string>
+    <string name="app_wisconsin_advertising1">مرتب‌سازی کارت‌ها و انعطاف‌پذیری ذهنی</string>
     <string name="app_wisconsin_advertising2">با کارت‌های ویسکانسین بازی کن</string>
-    <string name="app_mind_adaptivity_advertising1">روان‌شناسی و آزمون روان‌شناختی</string>
+    <string name="app_mind_adaptivity_advertising1">مرتب‌سازی کارت‌ها و انعطاف‌پذیری ذهنی</string>
     <string name="app_mind_adaptivity_advertising2">با کارت‌های Mind Adaptivity بازی کن</string>
     <string name="app_chessboardscanner_advertising1">برنامه‌ای که صفحه‌های دوبعدی را اسکن و تحلیل می‌کند</string>
     <string name="app_chessboardscanner_advertising2">از صفحه‌های دیگر بگیر و تحلیل کن</string>
-    <string name="app_words_de_for_bg_advertising1">برای بلغاری‌زبانان: حافظهٔ منفعل خود را غنی کنید</string>
-    <string name="app_words_de_for_bg_advertising2">برای بلغاری‌زبانان: با بازی تثبیت کنید</string>
+    <string name="app_words_de_for_bg_advertising1">برای بلغاری‌زبانان: واژگان آلمانی خود را گسترش دهید</string>
+    <string name="app_words_de_for_bg_advertising2">واژه‌های آلمانی را با بازی تمرین کنید</string>
     <string name="loading">در حال بارگیری &#8230;</string>
     <string name="button_start">شروع</string>
     <string name="scores">امتیازها</string>
@@ -171,5 +171,25 @@
     <string name="achievement_desc_change_difficulty">سطح‌های دشواری مختلف را امتحان کردی</string>
     <string name="menu_privacy">سیاست حریم خصوصی</string>
     <string name="menu_eula">توافق‌نامهٔ مجوز</string>
+    <string name="achievements_toast_new_achievement">دستاورد جدید: %1$s</string>
+    <string name="share_via">اشتراک‌گذاری با</string>
+    <string name="ads_toast_loading_ad">در حال بارگیری تبلیغ … لطفاً صبر کنید.</string>
+    <string name="unlock_wait_days_hours">%1$s و %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d روز</item>
+        <item quantity="other">%1$d روز</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d ساعت</item>
+        <item quantity="other">%1$d ساعت</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d امتیاز</item>
+        <item quantity="other">%1$d امتیاز</item>
+    </plurals>
+    <string name="label_current_value">فعلی: %1$s</string>
+    <string name="level_number">مرحله %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

@@ -45,7 +45,7 @@
     <string name="app_mafk_advertising1">Грайте, тренуйтеся та навчайтеся</string>
     <string name="app_mafk_advertising2">Лічба, фігури, арифметика, послідовності</string>
     <string name="app_ec_advertising1">Гра з кольорами та словами</string>
-    <string name="app_ec_advertising2">Демонструє вам ефект Струпа</string>
+    <string name="app_ec_advertising2">Демонструє ефект Струпа</string>
     <string name="app_mos_advertising1">Допоможіть білці</string>
     <string name="app_mos_advertising2">Щоразу інший лабіринт</string>
     <string name="app_mod_advertising1">Допоможіть динозавру</string>
@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Стріляйте по летючих кульках</string>
     <string name="app_gravity_advertising1">Грайте з орбітами астероїдів</string>
     <string name="app_gravity_advertising2">Демонструє гравітацію в космосі</string>
-    <string name="app_wisconsin_advertising1">Психологія та психологічний тест</string>
+    <string name="app_wisconsin_advertising1">Сортування карток і гнучкість мислення</string>
     <string name="app_wisconsin_advertising2">Грайте з картками Вісконсина</string>
-    <string name="app_mind_adaptivity_advertising1">Психологія та психологічний тест</string>
+    <string name="app_mind_adaptivity_advertising1">Сортування карток і гнучкість мислення</string>
     <string name="app_mind_adaptivity_advertising2">Грайте з картками Mind Adaptivity</string>
     <string name="app_chessboardscanner_advertising1">Застосунок, що сканує та аналізує 2D-дошки</string>
     <string name="app_chessboardscanner_advertising2">Захоплюйте з інших екранів та аналізуйте</string>
-    <string name="app_words_de_for_bg_advertising1">Для тих, хто говорить болгарською: збагатіть пасивну пам’ять</string>
-    <string name="app_words_de_for_bg_advertising2">Для тих, хто говорить болгарською: закріплюйте у грі</string>
+    <string name="app_words_de_for_bg_advertising1">Для болгаромовних: розширте запас німецьких слів</string>
+    <string name="app_words_de_for_bg_advertising2">Тренуйте німецькі слова у грі</string>
     <string name="loading">Завантаження &#8230;</string>
     <string name="button_start">Почати</string>
     <string name="scores">Бали</string>
@@ -171,5 +171,31 @@
     <string name="achievement_desc_change_difficulty">Ви спробували різні рівні складності</string>
     <string name="menu_privacy">Політика конфіденційності</string>
     <string name="menu_eula">Ліцензійна угода</string>
+    <string name="achievements_toast_new_achievement">Нове досягнення: %1$s</string>
+    <string name="share_via">Поділитися через</string>
+    <string name="ads_toast_loading_ad">Завантаження реклами … зачекайте.</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дні</item>
+        <item quantity="many">%1$d днів</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d година</item>
+        <item quantity="few">%1$d години</item>
+        <item quantity="many">%1$d годин</item>
+        <item quantity="other">%1$d години</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d бал</item>
+        <item quantity="few">%1$d бали</item>
+        <item quantity="many">%1$d балів</item>
+        <item quantity="other">%1$d бала</item>
+    </plurals>
+    <string name="label_current_value">Поточний: %1$s</string>
+    <string name="level_number">Рівень %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

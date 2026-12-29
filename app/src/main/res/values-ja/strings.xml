@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">飛んでいる風船を撃とう</string>
     <string name="app_gravity_advertising1">小惑星の軌道で遊ぼう</string>
     <string name="app_gravity_advertising2">宇宙の重力を体験できます</string>
-    <string name="app_wisconsin_advertising1">心理学と心理テスト</string>
+    <string name="app_wisconsin_advertising1">カード分類と思考の柔軟性</string>
     <string name="app_wisconsin_advertising2">ウィスコンシンカードで遊ぼう</string>
-    <string name="app_mind_adaptivity_advertising1">心理学と心理テスト</string>
+    <string name="app_mind_adaptivity_advertising1">カード分類と思考の柔軟性</string>
     <string name="app_mind_adaptivity_advertising2">Mind Adaptivity カードで遊ぼう</string>
     <string name="app_chessboardscanner_advertising1">2Dの盤面をスキャンして解析するアプリ</string>
     <string name="app_chessboardscanner_advertising2">他の画面から取り込んで解析</string>
-    <string name="app_words_de_for_bg_advertising1">ブルガリア語話者向け：受動的な記憶を豊かに</string>
-    <string name="app_words_de_for_bg_advertising2">ブルガリア語話者向け：遊びながら定着</string>
+    <string name="app_words_de_for_bg_advertising1">ブルガリア語話者向け：ドイツ語の語彙を増やそう</string>
+    <string name="app_words_de_for_bg_advertising2">遊びながらドイツ語の単語を練習</string>
     <string name="loading">読み込み中&#8230;</string>
     <string name="button_start">スタート</string>
     <string name="scores">スコア</string>
@@ -171,5 +171,22 @@
     <string name="achievement_desc_change_difficulty">さまざまな難易度を試しました</string>
     <string name="menu_privacy">プライバシーポリシー</string>
     <string name="menu_eula">使用許諾契約</string>
+    <string name="achievements_toast_new_achievement">新しい実績：%1$s</string>
+    <string name="share_via">共有方法</string>
+    <string name="ads_toast_loading_ad">広告を読み込み中… お待ちください。</string>
+    <string name="unlock_wait_days_hours">%1$s%2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="other">%1$d日</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="other">%1$d時間</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="other">%1$d ポイント</item>
+    </plurals>
+    <string name="label_current_value">現在：%1$s</string>
+    <string name="level_number">レベル %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

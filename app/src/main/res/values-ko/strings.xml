@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">날아다니는 풍선 쏘기</string>
     <string name="app_gravity_advertising1">소행성 궤도로 놀아요</string>
     <string name="app_gravity_advertising2">우주의 중력을 보여 줍니다</string>
-    <string name="app_wisconsin_advertising1">심리학과 심리 테스트</string>
+    <string name="app_wisconsin_advertising1">카드 분류와 사고의 유연성</string>
     <string name="app_wisconsin_advertising2">위스콘신 카드로 놀아요</string>
-    <string name="app_mind_adaptivity_advertising1">심리학과 심리 테스트</string>
+    <string name="app_mind_adaptivity_advertising1">카드 분류와 사고의 유연성</string>
     <string name="app_mind_adaptivity_advertising2">Mind Adaptivity 카드로 놀아요</string>
     <string name="app_chessboardscanner_advertising1">2D 보드를 스캔하고 분석하는 앱</string>
     <string name="app_chessboardscanner_advertising2">다른 화면에서 캡처하고 분석</string>
-    <string name="app_words_de_for_bg_advertising1">불가리아어 사용자용: 수동적 기억을 풍부하게</string>
-    <string name="app_words_de_for_bg_advertising2">불가리아어 사용자용: 게임으로 익히기</string>
+    <string name="app_words_de_for_bg_advertising1">불가리아어 사용자용: 독일어 어휘를 늘려 보세요</string>
+    <string name="app_words_de_for_bg_advertising2">게임으로 독일어 단어 연습하기</string>
     <string name="loading">로드 중 &#8230;</string>
     <string name="button_start">시작</string>
     <string name="scores">점수</string>
@@ -171,5 +171,22 @@
     <string name="achievement_desc_change_difficulty">여러 난이도를 시도해 보았습니다</string>
     <string name="menu_privacy">개인정보처리방침</string>
     <string name="menu_eula">라이선스 계약</string>
+    <string name="achievements_toast_new_achievement">새 업적: %1$s</string>
+    <string name="share_via">공유 방법</string>
+    <string name="ads_toast_loading_ad">광고 로드 중 … 잠시 기다려 주세요.</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="other">%1$d일</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="other">%1$d점</item>
+    </plurals>
+    <string name="label_current_value">현재: %1$s</string>
+    <string name="level_number">레벨 %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

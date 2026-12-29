@@ -161,7 +161,7 @@ public class SocialProvider_Dummy implements ISocialProvider {
 		      */
 			
 			if (app.getCurrentActivity() != null) {
-				app.getCurrentActivity().startActivityForResult(Intent.createChooser(shareIntent, "Share via"), ISocialProvider.REQUEST_CODE_INVITE);
+				app.getCurrentActivity().startActivityForResult(Intent.createChooser(shareIntent, app.getString(R.string.share_via)), ISocialProvider.REQUEST_CODE_INVITE);
 				
 	        	IEventsManager eventsManager = Application_Base.getInstance().getEventsManager();
 	    		eventsManager.register(app, IEvent_Base.EVENT_MARKETING_INVITE_FRIENDS);

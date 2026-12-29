@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Schiet de vliegende ballonnen kapot</string>
     <string name="app_gravity_advertising1">Speel met de banen van asteroïden</string>
     <string name="app_gravity_advertising2">Laat zwaartekracht in de ruimte zien</string>
-    <string name="app_wisconsin_advertising1">Psychologie en psychologische test</string>
+    <string name="app_wisconsin_advertising1">Kaarten sorteren en mentale flexibiliteit</string>
     <string name="app_wisconsin_advertising2">Speel met Wisconsin-kaarten</string>
-    <string name="app_mind_adaptivity_advertising1">Psychologie en psychologische test</string>
+    <string name="app_mind_adaptivity_advertising1">Kaarten sorteren en mentale flexibiliteit</string>
     <string name="app_mind_adaptivity_advertising2">Speel met Mind Adaptivity-kaarten</string>
     <string name="app_chessboardscanner_advertising1">App die 2D-borden scant en analyseert</string>
     <string name="app_chessboardscanner_advertising2">Leg andere schermen vast en analyseer</string>
-    <string name="app_words_de_for_bg_advertising1">Voor Bulgaarstaligen: verrijk je passieve geheugen</string>
-    <string name="app_words_de_for_bg_advertising2">Voor Bulgaarstaligen: oefen spelenderwijs</string>
+    <string name="app_words_de_for_bg_advertising1">Voor Bulgaarstaligen: vergroot je Duitse woordenschat</string>
+    <string name="app_words_de_for_bg_advertising2">Oefen Duitse woorden spelenderwijs</string>
     <string name="loading">Laden &#8230;</string>
     <string name="button_start">Starten</string>
     <string name="scores">Scores</string>
@@ -171,5 +171,25 @@
     <string name="achievement_desc_change_difficulty">Je hebt verschillende moeilijkheidsniveaus geprobeerd</string>
     <string name="menu_privacy">Privacybeleid</string>
     <string name="menu_eula">Licentieovereenkomst</string>
+    <string name="achievements_toast_new_achievement">Nieuwe prestatie: %1$s</string>
+    <string name="share_via">Delen via</string>
+    <string name="ads_toast_loading_ad">Advertentie laden … even geduld.</string>
+    <string name="unlock_wait_days_hours">%1$s en %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagen</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d uur</item>
+        <item quantity="other">%1$d uur</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d punt</item>
+        <item quantity="other">%1$d punten</item>
+    </plurals>
+    <string name="label_current_value">Huidig: %1$s</string>
+    <string name="level_number">Level %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

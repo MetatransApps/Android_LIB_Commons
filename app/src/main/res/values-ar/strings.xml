@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">أطلق النار على البالونات الطائرة</string>
     <string name="app_gravity_advertising1">العب بمدارات الكويكبات</string>
     <string name="app_gravity_advertising2">توضّح الجاذبية في الفضاء</string>
-    <string name="app_wisconsin_advertising1">علم النفس واختبار نفسي</string>
+    <string name="app_wisconsin_advertising1">فرز البطاقات والمرونة الذهنية</string>
     <string name="app_wisconsin_advertising2">العب ببطاقات ويسكونسن</string>
-    <string name="app_mind_adaptivity_advertising1">علم النفس واختبار نفسي</string>
+    <string name="app_mind_adaptivity_advertising1">فرز البطاقات والمرونة الذهنية</string>
     <string name="app_mind_adaptivity_advertising2">العب ببطاقات Mind Adaptivity</string>
     <string name="app_chessboardscanner_advertising1">تطبيق يمسح الرقع ثنائية الأبعاد ويحللها</string>
     <string name="app_chessboardscanner_advertising2">التقط من شاشات أخرى وحلّل</string>
-    <string name="app_words_de_for_bg_advertising1">للناطقين بالبلغارية: أثرِ ذاكرتك السلبية</string>
-    <string name="app_words_de_for_bg_advertising2">للناطقين بالبلغارية: رسّخ معرفتك باللعب</string>
+    <string name="app_words_de_for_bg_advertising1">للناطقين بالبلغارية: وسّع مفرداتك الألمانية</string>
+    <string name="app_words_de_for_bg_advertising2">تدرّب على الكلمات الألمانية باللعب</string>
     <string name="loading">جارٍ التحميل &#8230;</string>
     <string name="button_start">ابدأ</string>
     <string name="scores">النقاط</string>
@@ -171,5 +171,37 @@
     <string name="achievement_desc_change_difficulty">جرّبت مستويات صعوبة مختلفة</string>
     <string name="menu_privacy">سياسة الخصوصية</string>
     <string name="menu_eula">اتفاقية الترخيص</string>
+    <string name="achievements_toast_new_achievement">إنجاز جديد: %1$s</string>
+    <string name="share_via">مشاركة عبر</string>
+    <string name="ads_toast_loading_ad">جارٍ تحميل الإعلان … يُرجى الانتظار.</string>
+    <string name="unlock_wait_days_hours">%1$s و%2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="zero">%1$d يوم</item>
+        <item quantity="one">%1$d يوم</item>
+        <item quantity="two">%1$d يومان</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يومًا</item>
+        <item quantity="other">%1$d يوم</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="zero">%1$d ساعة</item>
+        <item quantity="one">%1$d ساعة</item>
+        <item quantity="two">%1$d ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="many">%1$d ساعة</item>
+        <item quantity="other">%1$d ساعة</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="zero">%1$d نقطة</item>
+        <item quantity="one">%1$d نقطة</item>
+        <item quantity="two">%1$d نقطتان</item>
+        <item quantity="few">%1$d نقاط</item>
+        <item quantity="many">%1$d نقطة</item>
+        <item quantity="other">%1$d نقطة</item>
+    </plurals>
+    <string name="label_current_value">الحالي: %1$s</string>
+    <string name="level_number">المستوى %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

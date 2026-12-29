@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">ยิงลูกโป่งที่ลอยอยู่</string>
     <string name="app_gravity_advertising1">เล่นกับวงโคจรของดาวเคราะห์น้อย</string>
     <string name="app_gravity_advertising2">แสดงแรงโน้มถ่วงในอวกาศ</string>
-    <string name="app_wisconsin_advertising1">จิตวิทยาและแบบทดสอบทางจิตวิทยา</string>
+    <string name="app_wisconsin_advertising1">การจัดเรียงไพ่และความยืดหยุ่นทางความคิด</string>
     <string name="app_wisconsin_advertising2">เล่นกับการ์ดวิสคอนซิน</string>
-    <string name="app_mind_adaptivity_advertising1">จิตวิทยาและแบบทดสอบทางจิตวิทยา</string>
+    <string name="app_mind_adaptivity_advertising1">การจัดเรียงไพ่และความยืดหยุ่นทางความคิด</string>
     <string name="app_mind_adaptivity_advertising2">เล่นกับการ์ด Mind Adaptivity</string>
     <string name="app_chessboardscanner_advertising1">แอปที่สแกนและวิเคราะห์กระดาน 2D</string>
     <string name="app_chessboardscanner_advertising2">จับภาพจากหน้าจออื่นและวิเคราะห์</string>
-    <string name="app_words_de_for_bg_advertising1">สำหรับผู้พูดภาษาบัลแกเรีย: เพิ่มพูนความจำแบบรับรู้</string>
-    <string name="app_words_de_for_bg_advertising2">สำหรับผู้พูดภาษาบัลแกเรีย: ฝึกให้แม่นด้วยการเล่น</string>
+    <string name="app_words_de_for_bg_advertising1">สำหรับผู้พูดภาษาบัลแกเรีย: เพิ่มคลังคำศัพท์ภาษาเยอรมัน</string>
+    <string name="app_words_de_for_bg_advertising2">ฝึกคำศัพท์ภาษาเยอรมันผ่านการเล่น</string>
     <string name="loading">กำลังโหลด &#8230;</string>
     <string name="button_start">เริ่ม</string>
     <string name="scores">คะแนน</string>
@@ -171,5 +171,22 @@
     <string name="achievement_desc_change_difficulty">คุณลองระดับความยากต่างๆ แล้ว</string>
     <string name="menu_privacy">นโยบายความเป็นส่วนตัว</string>
     <string name="menu_eula">ข้อตกลงการอนุญาตให้ใช้สิทธิ์</string>
+    <string name="achievements_toast_new_achievement">ความสำเร็จใหม่: %1$s</string>
+    <string name="share_via">แชร์ผ่าน</string>
+    <string name="ads_toast_loading_ad">กำลังโหลดโฆษณา … โปรดรอสักครู่</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="other">%1$d วัน</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="other">%1$d ชั่วโมง</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="other">%1$d คะแนน</item>
+    </plurals>
+    <string name="label_current_value">ปัจจุบัน: %1$s</string>
+    <string name="level_number">ด่าน %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

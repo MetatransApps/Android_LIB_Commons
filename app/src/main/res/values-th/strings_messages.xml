@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="unlock_level_question">ปลดล็อกอย่างไร?</string>
+    <string name="unlock_level_question">ปลดล็อกอย่างไร</string>
     <string name="unlock_level_collect_stars">เก็บ 3 ดาวในด่าน %1$d</string>
     <string name="unlock_level_wait">รอ %1$s</string>
     <string name="social_invite_subject">คำเชิญสู่ %1$s</string>

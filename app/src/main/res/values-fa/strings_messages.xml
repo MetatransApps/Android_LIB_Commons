@@ -5,7 +5,7 @@
     <string name="unlock_level_collect_stars">3 ستاره در مرحلهٔ %1$d جمع کنید</string>
     <string name="unlock_level_wait">%1$s صبر کنید</string>
     <string name="social_invite_subject">دعوت به %1$s</string>
-    <string name="social_invite_message">%1$s واقعاً جالب است. امتحانش کنید.</string>
+    <string name="social_invite_message">برنامهٔ %1$s واقعاً جالب است. امتحانش کنید.</string>
     <string name="or">یا</string>
     <string name="youhave">شما دارید</string>
     <string name="reward_earned">جایزه دریافت شد</string>

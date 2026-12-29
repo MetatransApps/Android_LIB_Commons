@@ -5,7 +5,7 @@
     <string name="achievements">Başarılar</string>
     <string name="achievement">Başarı</string>
     <string name="achievements_alert_title">Tebrikler!</string>
-    <string name="achievements_alert_message">Bir başarı kazandınız</string>
+    <string name="achievements_alert_message">Bir başarı kazandın</string>
     <string name="achievements_button_close">Kapat</string>
     <string name="achievements_button_showme">Göster</string>
     <string name="achievements_hidden_title">Gizli</string>
@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Uçan balonları vur</string>
     <string name="app_gravity_advertising1">Asteroit yörüngeleriyle oyna</string>
     <string name="app_gravity_advertising2">Uzayda yerçekimini gösterir</string>
-    <string name="app_wisconsin_advertising1">Psikoloji ve psikolojik test</string>
+    <string name="app_wisconsin_advertising1">Kart sınıflandırma ve zihinsel esneklik</string>
     <string name="app_wisconsin_advertising2">Wisconsin kartlarıyla oyna</string>
-    <string name="app_mind_adaptivity_advertising1">Psikoloji ve psikolojik test</string>
+    <string name="app_mind_adaptivity_advertising1">Kart sınıflandırma ve zihinsel esneklik</string>
     <string name="app_mind_adaptivity_advertising2">Mind Adaptivity kartlarıyla oyna</string>
     <string name="app_chessboardscanner_advertising1">2D tahtaları tarayan ve analiz eden uygulama</string>
     <string name="app_chessboardscanner_advertising2">Diğer ekranlardan yakala ve analiz et</string>
-    <string name="app_words_de_for_bg_advertising1">Bulgarca konuşanlar için: pasif hafızanı zenginleştir</string>
-    <string name="app_words_de_for_bg_advertising2">Bulgarca konuşanlar için: oynayarak pekiştir</string>
+    <string name="app_words_de_for_bg_advertising1">Bulgarca konuşanlar için: Almanca kelime hazneni genişlet</string>
+    <string name="app_words_de_for_bg_advertising2">Almanca kelimeleri oynayarak çalış</string>
     <string name="loading">Yükleniyor &#8230;</string>
     <string name="button_start">Başla</string>
     <string name="scores">Puanlar</string>
@@ -171,5 +171,25 @@
     <string name="achievement_desc_change_difficulty">Farklı zorluk seviyelerini denedin</string>
     <string name="menu_privacy">Gizlilik Politikası</string>
     <string name="menu_eula">Lisans Sözleşmesi</string>
+    <string name="achievements_toast_new_achievement">Yeni başarı: %1$s</string>
+    <string name="share_via">Şununla paylaş</string>
+    <string name="ads_toast_loading_ad">Reklam yükleniyor … lütfen bekle.</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d saat</item>
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d puan</item>
+        <item quantity="other">%1$d puan</item>
+    </plurals>
+    <string name="label_current_value">Geçerli: %1$s</string>
+    <string name="level_number">Seviye %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

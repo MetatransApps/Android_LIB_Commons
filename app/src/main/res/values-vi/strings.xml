@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Bắn những quả bóng bay</string>
     <string name="app_gravity_advertising1">Chơi với quỹ đạo của tiểu hành tinh</string>
     <string name="app_gravity_advertising2">Minh họa lực hấp dẫn trong không gian</string>
-    <string name="app_wisconsin_advertising1">Tâm lý học và bài kiểm tra tâm lý</string>
+    <string name="app_wisconsin_advertising1">Phân loại thẻ và sự linh hoạt tư duy</string>
     <string name="app_wisconsin_advertising2">Chơi với thẻ Wisconsin</string>
-    <string name="app_mind_adaptivity_advertising1">Tâm lý học và bài kiểm tra tâm lý</string>
+    <string name="app_mind_adaptivity_advertising1">Phân loại thẻ và sự linh hoạt tư duy</string>
     <string name="app_mind_adaptivity_advertising2">Chơi với thẻ Mind Adaptivity</string>
     <string name="app_chessboardscanner_advertising1">Ứng dụng quét và phân tích bàn cờ 2D</string>
     <string name="app_chessboardscanner_advertising2">Chụp từ màn hình khác và phân tích</string>
-    <string name="app_words_de_for_bg_advertising1">Dành cho người nói tiếng Bulgaria: làm giàu trí nhớ thụ động</string>
-    <string name="app_words_de_for_bg_advertising2">Dành cho người nói tiếng Bulgaria: củng cố qua trò chơi</string>
+    <string name="app_words_de_for_bg_advertising1">Dành cho người nói tiếng Bulgaria: mở rộng vốn từ tiếng Đức</string>
+    <string name="app_words_de_for_bg_advertising2">Luyện từ tiếng Đức qua trò chơi</string>
     <string name="loading">Đang tải &#8230;</string>
     <string name="button_start">Bắt đầu</string>
     <string name="scores">Điểm</string>
@@ -130,7 +130,7 @@
     <string name="colour_scheme_green_warm">Xanh lá ấm</string>
     <string name="colour_scheme_green_cool">Xanh lá mát</string>
     <string name="colour_scheme_red_warm">Đỏ ấm</string>
-    <string name="colour_scheme_red_cool">Đỏ lạnh</string>
+    <string name="colour_scheme_red_cool">Đỏ mát</string>
     <string name="colour_scheme_violet_mauve">Tím hoa cà</string>
     <string name="colour_scheme_gray">Xám</string>
     <string name="colour_scheme_brown">Nâu</string>
@@ -171,5 +171,22 @@
     <string name="achievement_desc_change_difficulty">Bạn đã thử nhiều mức độ khó khác nhau</string>
     <string name="menu_privacy">Chính sách quyền riêng tư</string>
     <string name="menu_eula">Thỏa thuận cấp phép</string>
+    <string name="achievements_toast_new_achievement">Thành tích mới: %1$s</string>
+    <string name="share_via">Chia sẻ qua</string>
+    <string name="ads_toast_loading_ad">Đang tải quảng cáo … vui lòng chờ.</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="other">%1$d điểm</item>
+    </plurals>
+    <string name="label_current_value">Hiện tại: %1$s</string>
+    <string name="level_number">Màn %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

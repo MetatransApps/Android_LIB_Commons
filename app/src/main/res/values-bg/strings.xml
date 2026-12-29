@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 	
-    <string name="game_over">Играта Приключи</string>
+    <string name="game_over">Край на играта</string>
     
     <string name="achievements">Постижения</string>
     <string name="achievement">Постижение</string>
@@ -25,11 +25,11 @@
     <string name="unlock_level_2">Събери 3 звезди на ниво</string>
     <string name="unlock_level_3">Чакай</string>
     
-    <string name="menu_rate_review_upgrades_title">Рейтинг, Ревю, Обновления</string>
-    <string name="menu_checkforupdates_title">Проверка за Обновление</string>
+    <string name="menu_rate_review_upgrades_title">Оценка, отзив, обновления</string>
+    <string name="menu_checkforupdates_title">Проверка за обновления</string>
     <string name="menu_checkforupdates_desc">Отваря страницата на приложението</string>
     
-    <string name="new_game_fulltext">Нова Игра</string>
+    <string name="new_game_fulltext">Нова игра</string>
     <string name="button_back">Назад</string>
     <string name="label_mode">Режим</string>
 
@@ -52,49 +52,49 @@
     <string name="label_leaderboards_not_available">Класациите не са свързани. Изисква се вход.</string>
     
     <string name="label_invite">Покани</string>
-    <string name="label_moregames">Още Игри</string>
+    <string name="label_moregames">Още игри</string>
     <string name="label_installed">Инсталирано</string>
     
     <string name="label_advertising_free_1">Реклама</string>
-    <string name="label_advertising_free_2">С Реклами</string>
+    <string name="label_advertising_free_2">С реклами</string>
     <string name="label_advertising_paid_1">Реклама</string>
-    <string name="label_advertising_paid_2">Без Реклами</string>
+    <string name="label_advertising_paid_2">Без реклами</string>
 
 
     <string name="app_cafk_name">Гросмайстор в Детската Градина</string>
     <string name="app_cafk_name_paid">Гросмайстор в Детската Градина</string>
-	<string name="app_cafk_advertising1">Играй и Учи Шах. Забавлявай се.</string>
-	<string name="app_cafk_advertising2">От Детската Градина до Гросмайстор</string>
+	<string name="app_cafk_advertising1">Играй и учи шах. Забавлявай се.</string>
+	<string name="app_cafk_advertising2">Шах от детската градина до гросмайстор</string>
 
 	<string name="app_bagaturchess_name">Багатур Шах Енджин</string>
     <string name="app_bagaturchess_name_paid">Багатур Шах Енджин</string>
-	<string name="app_bagaturchess_advertising1">Офлайн Шах с 16 Нива на Сила</string>
-	<string name="app_bagaturchess_advertising2">Играй с Багатур AI</string>
+	<string name="app_bagaturchess_advertising1">Офлайн шах с 16 нива на сила</string>
+	<string name="app_bagaturchess_advertising2">Играй шах с Bagatur AI</string>
 
 	<string name="app_mafk_name">Математика от Начало до Клас 4</string>
 	<string name="app_mafk_name_paid">Математика от Начало до Клас 4</string>
-	<string name="app_mafk_advertising1">Играй, Упражнявай се и Учи</string>
-	<string name="app_mafk_advertising2">Броене, Форми, Аритметика, Редици</string>
+	<string name="app_mafk_advertising1">Играй, упражнявай се и учи</string>
+	<string name="app_mafk_advertising2">Броене, форми, аритметика, редици</string>
 
 	<string name="app_ec_name">Струп Ефект Тест</string>
 	<string name="app_ec_name_paid">Струп Ефект Тест</string>
-	<string name="app_ec_advertising1">Игра с Цветове и Думи</string>
-	<string name="app_ec_advertising2">Демонстрира за Вас Ефекта на Струп</string>
+	<string name="app_ec_advertising1">Игра с цветове и думи</string>
+	<string name="app_ec_advertising2">Демонстрира ефекта на Струп</string>
 
 	<string name="app_mos_name">Лабиринтът на Катерицата</string>
 	<string name="app_mos_name_paid">Лабиринтът на Катерицата</string>
-	<string name="app_mos_advertising1">Помогни на Катерицата</string>
+	<string name="app_mos_advertising1">Помогни на катерицата</string>
 	<string name="app_mos_advertising2">Всеки път различен лабиринт</string>
 
     <string name="app_mod_name">Лабиринтът на Динозаврите</string>
     <string name="app_mod_name_paid">Лабиринтът на Динозаврите</string>
-    <string name="app_mod_advertising1">Помогни на Динозавърът</string>
+    <string name="app_mod_advertising1">Помогни на динозавъра</string>
     <string name="app_mod_advertising2">Всеки път различен лабиринт</string>
 
 	<string name="app_stb_name">Нонстоп Стрелба по Балони</string>
 	<string name="app_stb_name_paid">Нонстоп Стрелба по Балони</string>
-	<string name="app_stb_advertising1">Проста Игра за Деца и Възрастни</string>
-	<string name="app_stb_advertising2">Спукайте Летящите Балони</string>
+	<string name="app_stb_advertising1">Проста игра за деца и възрастни</string>
+	<string name="app_stb_advertising2">Спукай летящите балони</string>
 
 	<string name="app_gravity_name">Гравитационна Сила</string>
 	<string name="app_gravity_name_paid">Гравитационна Сила</string>
@@ -103,23 +103,23 @@
 
     <string name="app_wisconsin_name">Тест за Сортиране с Уисконсин Карти</string>
     <string name="app_wisconsin_name_paid">Тест за Сортиране с Уисконсин Карти</string>
-    <string name="app_wisconsin_advertising1">Психологически Тест</string>
-    <string name="app_wisconsin_advertising2">Играй с Уисконсин Карти</string>
+    <string name="app_wisconsin_advertising1">Сортиране на карти и гъвкаво мислене</string>
+    <string name="app_wisconsin_advertising2">Играй с картите на Уисконсин</string>
 
     <string name="app_mind_adaptivity_name">Карти за Умствена Адаптивност</string>
     <string name="app_mind_adaptivity_name_paid">Карти за Умствена Адаптивност</string>
-    <string name="app_mind_adaptivity_advertising1">Психологически Тест</string>
-    <string name="app_mind_adaptivity_advertising2">Играй с Картите за Адаптивност</string>
+    <string name="app_mind_adaptivity_advertising1">Сортиране на карти и гъвкаво мислене</string>
+    <string name="app_mind_adaptivity_advertising2">Играй с картите за адаптивност</string>
 
     <string name="app_chessboardscanner_name">Скенер на Шахматни Позиции</string>
     <string name="app_chessboardscanner_name_paid">Скенер на Шахматни Позиции</string>
-    <string name="app_chessboardscanner_advertising1">Приложение, което Сканира и Анализира 2D Дъски</string>
-    <string name="app_chessboardscanner_advertising2">Снимай Други Екрани и Анализирай</string>
+    <string name="app_chessboardscanner_advertising1">Приложение, което сканира и анализира 2D дъски</string>
+    <string name="app_chessboardscanner_advertising2">Снимай други екрани и анализирай</string>
 
     <string name="app_words_de_for_bg_name">Немски Думи за Българи</string>
     <string name="app_words_de_for_bg_name_paid">Немски Думи за Българи</string>
-    <string name="app_words_de_for_bg_advertising1">Обогати пасивната Си Памет</string>
-    <string name="app_words_de_for_bg_advertising2">Затвърди думите чрез Практика Играейки</string>
+    <string name="app_words_de_for_bg_advertising1">Разшири немския си речник</string>
+    <string name="app_words_de_for_bg_advertising2">Упражнявай немски думи с игра</string>
 
     <string name="loading">Зареждане &#8230;</string>
     <string name="button_start">Старт</string>
@@ -160,22 +160,17 @@
 
     <string name="description">Описание</string>
     <string name="metatransapps">Метатранс Апс</string>
-    <string name="company_home_online">Уеб Сайт на Компанията</string>
-    <string name="company_home_offline">Уеб Сайт на Компанията - Локално</string>
-    <string name="buy_title">Платена Версия</string>
-    <string name="buy_desc">Без Реклами</string>
+    <string name="company_home_online">Уебсайт на компанията</string>
+    <string name="company_home_offline">Уебсайт на компанията (офлайн)</string>
+    <string name="buy_title">Платена версия</string>
+    <string name="buy_desc">Без реклами</string>
     
-    <string name="alert_title">Предупреждение преди действие</string>
+    <string name="alert_title">Потвърждение</string>
     <string name="alert_message_newgame">Нова игра?</string>
-    <string name="alert_message_newmove">Искате ли да отмените текущата последователност от ходове, започвайки от текущия ход?</string>
+    <string name="alert_message_newmove">Искате ли да презапишете ходовете след текущия ход?</string>
 
     <string name="alert_message_rateapp_needs_review">Приложението има нужда от вашия рейтинг</string>
-    <string name="alert_message_rateapp_long_text">\nОценете приложението сега?
-        \n\nТова приложение се нуждае от справедлива оценка в магазина за приложения, за да се конкурира с другите приложения.
-        \n\nИзползвали сте го известно време и можете да дадете валидна оценка, без значение дали е 5 звезди или не.
-        \n\nБлагодаря за обратната връзка!
-        \n
-    </string>
+    <string name="alert_message_rateapp_long_text">\nЩе оцените ли приложението сега?\n \n\nТова приложение се нуждае от справедлива оценка в магазина за приложения, за да се конкурира с другите приложения.\n \n\nИзползвате го от известно време и можете да дадете обективна оценка, без значение дали е 5 звезди, или не.\n \n\nБлагодарим за отзива!\n \n\n</string>
     <string name="dont_ask_again">Не питай отново</string>
     <string name="not_now">Не сега</string>
 
@@ -189,32 +184,32 @@
     <string name="exit">Изход</string>
     <string name="label_continue">Продължи</string>
     
-    <string name="alert_message_eula">Условия за Ползване</string>
+    <string name="alert_message_eula">Лицензно споразумение</string>
     <string name="eula_open">Прочети</string>
-    <string name="agree">Съгласен</string>
-    <string name="disagree">Не съгласен</string>
+    <string name="agree">Съгласен съм</string>
+    <string name="disagree">Не съм съгласен</string>
     
     <string name="alert_message_exit">Излизане от приложението?</string>
     
     <string name="label_current">Текущ</string>
         
-    <string name="menu_main">Главно Меню</string>
+    <string name="menu_main">Главно меню</string>
         
     <string name="menu_colour_scheme">Цветове</string>
-    <string name="colour_scheme">Избор На Цветове</string>
-    <string name="colour_scheme_blue_dove">Син Гълъб</string>
-    <string name="colour_scheme_blue_petrol">Петролено Синьо</string>
-    <string name="colour_scheme_green_warm">Топъл Зелен</string>
-    <string name="colour_scheme_green_cool">Студен Зелен</string>
-    <string name="colour_scheme_red_warm">Топъл Червен</string>
-    <string name="colour_scheme_red_cool">Студен Червен</string>
-    <string name="colour_scheme_violet_mauve">Виолетов</string>
-    <string name="colour_scheme_gray">Сив</string>
-    <string name="colour_scheme_brown">Кафяв</string>
-    <string name="colour_scheme_blue_sky_on_gray">Небесно Синьо на сив фон</string>
+    <string name="colour_scheme">Избор на цветове</string>
+    <string name="colour_scheme_blue_dove">Гълъбовосиньо</string>
+    <string name="colour_scheme_blue_petrol">Петролено синьо</string>
+    <string name="colour_scheme_green_warm">Топло зелено</string>
+    <string name="colour_scheme_green_cool">Студено зелено</string>
+    <string name="colour_scheme_red_warm">Топло червено</string>
+    <string name="colour_scheme_red_cool">Студено червено</string>
+    <string name="colour_scheme_violet_mauve">Виолетово</string>
+    <string name="colour_scheme_gray">Сиво</string>
+    <string name="colour_scheme_brown">Кафяво</string>
+    <string name="colour_scheme_blue_sky_on_gray">Небесносиньо на сиво</string>
 
     <string name="menu_difficulty">Трудност</string>
-    <string name="menu_difficulty_desc">Избор На Трудност</string>
+    <string name="menu_difficulty_desc">Избор на трудност</string>
     <string name="menu_difficulty_1">Ниво 1</string>
     <string name="menu_difficulty_2">Ниво 2</string>
     <string name="menu_difficulty_3">Ниво 3</string>
@@ -240,17 +235,37 @@
     <string name="achievement_title_stop_pieces">Спри движещите се картинки</string>
     <string name="achievement_title_change_colours">Пробвай цветовете</string>
     <string name="achievement_title_change_mode">Пробвай режимите на игра</string>
-    <string name="achievement_title_read_help">Прочетете упътването</string>
-    <string name="achievement_title_change_difficulty">Експериментирайте с трудността</string>
+    <string name="achievement_title_read_help">Прочети упътването</string>
+    <string name="achievement_title_change_difficulty">Експериментирай с трудността</string>
     
-    <string name="achievement_desc_invite_3_friends">Вие споделихте играта с вашите приятели</string>
-	<string name="achievement_desc_stop_pieces">Вие спряхте движещите се картинки</string>
-    <string name="achievement_desc_change_colours">Вие изпробвахте цветовете</string>
-    <string name="achievement_desc_change_mode">Вие изпробвахте режимите на игра</string>
-    <string name="achievement_desc_read_help">Вие сте наясно с пълните възможности</string>
-    <string name="achievement_desc_change_difficulty">Вие изпробвахте различни трудности на игра</string>
+    <string name="achievement_desc_invite_3_friends">Споделихте играта с приятелите си</string>
+	<string name="achievement_desc_stop_pieces">Спряхте движещите се картинки</string>
+    <string name="achievement_desc_change_colours">Изпробвахте цветовете</string>
+    <string name="achievement_desc_change_mode">Изпробвахте режимите на игра</string>
+    <string name="achievement_desc_read_help">Вече познавате всички възможности</string>
+    <string name="achievement_desc_change_difficulty">Изпробвахте различни нива на трудност</string>
     
-    <string name="menu_privacy">Поверителност</string>
+    <string name="menu_privacy">Политика за поверителност</string>
     <string name="menu_eula">Лицензно споразумение</string>
-    
+    <string name="achievements_toast_new_achievement">Ново постижение: %1$s</string>
+    <string name="share_via">Сподели чрез</string>
+    <string name="ads_toast_loading_ad">Зареждане на реклама … моля, изчакайте.</string>
+    <string name="unlock_wait_days_hours">%1$s и %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d ден</item>
+        <item quantity="other">%1$d дни</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d точка</item>
+        <item quantity="other">%1$d точки</item>
+    </plurals>
+    <string name="label_current_value">Текущ: %1$s</string>
+    <string name="level_number">Ниво %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
+
 </resources>

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 	
-    <string name="game_over">Игра Закончена</string>
+    <string name="game_over">Игра окончена</string>
     
     <string name="achievements">Достижения</string>
     <string name="achievement">Достижение</string>
     
-    <string name="achievements_alert_title">Поздравляю!</string>
+    <string name="achievements_alert_title">Поздравляем!</string>
     <string name="achievements_alert_message">Вы получили достижение</string>
     <string name="achievements_button_close">Закрыть</string>
-    <string name="achievements_button_showme">Покажите мне</string>
+    <string name="achievements_button_showme">Показать</string>
     
     <string name="achievements_hidden_title">Скрытое</string>
     <string name="achievements_locked_title">Заблокировано</string>
@@ -25,11 +25,11 @@
     <string name="unlock_level_2">Соберите 3 звезды в уровне</string>
     <string name="unlock_level_3">Подожди</string>
     
-    <string name="menu_rate_review_upgrades_title">Рейтинг, Обзор, Обновления</string>
-    <string name="menu_checkforupdates_title">Проверить Обновления</string>
+    <string name="menu_rate_review_upgrades_title">Оценка, отзыв, обновления</string>
+    <string name="menu_checkforupdates_title">Проверить обновления</string>
     <string name="menu_checkforupdates_desc">Открыть страницу приложения</string>
     
-    <string name="new_game_fulltext">Новая Игра</string>
+    <string name="new_game_fulltext">Новая игра</string>
     <string name="button_back">Назад</string>
     <string name="label_mode">Режим</string>
 
@@ -48,75 +48,75 @@
     <string name="label_noconnection">Нет соединения</string>
     <string name="label_notsignedin">Вход не выполнен</string>
     <string name="label_connecting">Соединение &#8230;</string>
-    <string name="label_welcome">Добро Пожаловать</string>
+    <string name="label_welcome">Добро пожаловать</string>
     <string name="label_leaderboards_not_available">Таблицы лидеров не подключены. Требуется вход.</string>
     
     <string name="label_invite">Пригласить</string>
-    <string name="label_moregames">Другие Игры</string>
+    <string name="label_moregames">Другие игры</string>
     <string name="label_installed">Установлено</string>
     
     <string name="label_advertising_free_1">Реклама</string>
-    <string name="label_advertising_free_2">С Рекламой</string>
+    <string name="label_advertising_free_2">С рекламой</string>
     <string name="label_advertising_paid_1">Реклама</string>
-    <string name="label_advertising_paid_2">Без Рекламы</string>
+    <string name="label_advertising_paid_2">Без рекламы</string>
 
 
     <string name="app_cafk_name">Шахматы от Детей до Гроссмейстеров</string>
     <string name="app_cafk_name_paid">Шахматы от Детей до Гроссмейстеров</string>
-	<string name="app_cafk_advertising1">Играйте в Шахматы и Учитесь. Веселитесь.</string>
-	<string name="app_cafk_advertising2">От детского Сада до Гроссмейстера</string>
+	<string name="app_cafk_advertising1">Играйте в шахматы и учитесь. Веселитесь!</string>
+	<string name="app_cafk_advertising2">Шахматы от детского сада до гроссмейстера</string>
 	
-	<string name="app_bagaturchess_name">Багатур Движок для Шахмат</string>
-    <string name="app_bagaturchess_name_paid">Багатур Движок для Шахмат</string>
-	<string name="app_bagaturchess_advertising1">Автономные Шахматы с 16 Уровнями Силы</string>
-	<string name="app_bagaturchess_advertising2">Играйте в Шахматы с Багатур AI</string>
+	<string name="app_bagaturchess_name">Шахматный движок Багатур</string>
+    <string name="app_bagaturchess_name_paid">Шахматный движок Багатур</string>
+	<string name="app_bagaturchess_advertising1">Шахматы офлайн с 16 уровнями силы</string>
+	<string name="app_bagaturchess_advertising2">Играйте в шахматы с Багатур AI</string>
 	
 	<string name="app_mafk_name">Детская Математика до 4 Класса</string>
-	<string name="app_mafk_name_paid">Детская Математика до 4 Классa</string>
-	<string name="app_mafk_advertising1">Играйте, Тренируйтесь и Учитесь</string>
-	<string name="app_mafk_advertising2">Подсчет, Формы, Арифметика, Последовательности</string>
+	<string name="app_mafk_name_paid">Детская Математика до 4 Класса</string>
+	<string name="app_mafk_advertising1">Играйте, тренируйтесь и учитесь</string>
+	<string name="app_mafk_advertising2">Счёт, фигуры, арифметика, последовательности</string>
 	
-	<string name="app_ec_name">Струп Эффект Тест</string>
-	<string name="app_ec_name_paid">Струп Эффект Тест</string>
-	<string name="app_ec_advertising1">Играйте в Игру с Цветами и Словами</string>
-	<string name="app_ec_advertising2">Демонстрирует вам эффект Струпа</string>
+	<string name="app_ec_name">Тест на эффект Струпа</string>
+	<string name="app_ec_name_paid">Тест на эффект Струпа</string>
+	<string name="app_ec_advertising1">Игра с цветами и словами</string>
+	<string name="app_ec_advertising2">Демонстрирует эффект Струпа</string>
 	
-	<string name="app_mos_name">Лабиринт Белку 2D</string>
-	<string name="app_mos_name_paid">Лабиринт Белку 2D</string>
-	<string name="app_mos_advertising1">Помогите Белке</string>
-	<string name="app_mos_advertising2">Каждый раз новый Лабиринт</string>
+	<string name="app_mos_name">Лабиринт Белки</string>
+	<string name="app_mos_name_paid">Лабиринт Белки</string>
+	<string name="app_mos_advertising1">Помогите белке</string>
+	<string name="app_mos_advertising2">Каждый раз новый лабиринт</string>
 
     <string name="app_mod_name">Лабиринт Динозавров 2D</string>
     <string name="app_mod_name_paid">Лабиринт Динозавров 2D</string>
-    <string name="app_mod_advertising1">Помогите Динозавру</string>
+    <string name="app_mod_advertising1">Помогите динозавру</string>
     <string name="app_mod_advertising2">Каждый раз новый лабиринт</string>
 
-	<string name="app_stb_name">Беспосадочные Воздушные Шары</string>
-	<string name="app_stb_name_paid">Беспосадочные Воздушные Шары</string>
-	<string name="app_stb_advertising1">Простая Игра для Детей и Взрослых</string>
-	<string name="app_stb_advertising2">Стрельба по Летающим Шарам</string>
+	<string name="app_stb_name">Стрельба по шарикам</string>
+	<string name="app_stb_name_paid">Стрельба по шарикам</string>
+	<string name="app_stb_advertising1">Простая игра для детей и взрослых</string>
+	<string name="app_stb_advertising2">Стрельба по летающим шарам</string>
 	
-	<string name="app_gravity_name">Гравитационный Палец 137</string>
-	<string name="app_gravity_name_paid">Гравитационный Палец 137</string>
-	<string name="app_gravity_advertising1">Управляйте Орбитами Астероидов</string>
-	<string name="app_gravity_advertising2">Демонстрирует Гравитацию в Космосе</string>
+	<string name="app_gravity_name">Сила Гравитации</string>
+	<string name="app_gravity_name_paid">Сила Гравитации</string>
+	<string name="app_gravity_advertising1">Управляйте орбитами астероидов</string>
+	<string name="app_gravity_advertising2">Демонстрирует гравитацию в космосе</string>
 
-    <string name="app_wisconsin_name">Тест Сортировки Карты Висконсина</string>
-    <string name="app_wisconsin_name_paid">Тест Сортировки Карты Висконсина</string>
-    <string name="app_wisconsin_advertising1">Психология и Психологический Тест</string>
-    <string name="app_wisconsin_advertising2">Играйте с Картами Висконсина</string>
+    <string name="app_wisconsin_name">Висконсинский тест сортировки карточек</string>
+    <string name="app_wisconsin_name_paid">Висконсинский тест сортировки карточек</string>
+    <string name="app_wisconsin_advertising1">Сортировка карт и гибкость мышления</string>
+    <string name="app_wisconsin_advertising2">Играйте с картами Висконсина</string>
 
-    <string name="app_mind_adaptivity_name">Тест на адаптивность карты (MAT Cards)</string>
-    <string name="app_mind_adaptivity_name_paid">Тест на адаптивность карты (MAT Cards)</string>
-    <string name="app_mind_adaptivity_advertising1">Психологический тест</string>
+    <string name="app_mind_adaptivity_name">Карты для умственной адаптации</string>
+    <string name="app_mind_adaptivity_name_paid">Карты для умственной адаптации</string>
+    <string name="app_mind_adaptivity_advertising1">Сортировка карт и гибкость мышления</string>
     <string name="app_mind_adaptivity_advertising2">Играйте с картами адаптации</string>
 
     <string name="app_chessboardscanner_name">Сканер Шахматных Позиций</string>
     <string name="app_chessboardscanner_name_paid">Сканер Шахматных Позиций</string>
-    <string name="app_chessboardscanner_advertising1">Приложение Сканирующее Двухмерную Доску</string>
-    <string name="app_chessboardscanner_advertising2">Снимайте Другие экраны и Анализируйте</string>
-    <string name="app_words_de_for_bg_advertising1">Для говорящих на болгарском: обогатите пассивную память</string>
-    <string name="app_words_de_for_bg_advertising2">Для говорящих на болгарском: закрепляйте знания в игре</string>
+    <string name="app_chessboardscanner_advertising1">Сканирует и анализирует 2D-доски</string>
+    <string name="app_chessboardscanner_advertising2">Снимайте с других экранов и анализируйте</string>
+    <string name="app_words_de_for_bg_advertising1">Для говорящих по-болгарски: пополните запас немецких слов</string>
+    <string name="app_words_de_for_bg_advertising2">Тренируйте немецкие слова в игре</string>
 
     <string name="loading">Загрузка &#8230;</string>
     <string name="button_start">Старт</string>
@@ -126,7 +126,7 @@
     <string name="youhave">У вас есть</string>
     
     <string name="imissyou">Я скучаю по тебе</string>
-    <string name="playwithme">Играть со мной</string>
+    <string name="playwithme">Поиграй со мной</string>
     
     <string name="button_menu">Меню</string>
     <string name="button_undo">Отменить</string>
@@ -157,12 +157,12 @@
 
     <string name="description">Описание</string>
     <string name="metatransapps">Метатранс Апс</string>
-    <string name="company_home_online">Сайт Компании</string>
-    <string name="company_home_offline">Сайт Компании - Офлайн</string>
-    <string name="buy_title">Платная Версия</string>
-    <string name="buy_desc">Без Рекламы</string>
+    <string name="company_home_online">Сайт компании</string>
+    <string name="company_home_offline">Сайт компании (офлайн)</string>
+    <string name="buy_title">Платная версия</string>
+    <string name="buy_desc">Без рекламы</string>
     
-    <string name="alert_title">Предупреждение перед действием</string>
+    <string name="alert_title">Подтверждение</string>
     <string name="alert_message_newgame">Новая игра?</string>
     <string name="alert_message_newmove">Перезаписать текущую последовательность ходов, начиная с текущего хода?</string>
 
@@ -173,14 +173,14 @@
         \n\nСпасибо за ваш отзыв!
         \n
     </string>
-    <string name="dont_ask_again">Больше не спрашивай</string>
+    <string name="dont_ask_again">Больше не спрашивать</string>
     <string name="not_now">Не сейчас</string>
 
     <string name="alert_message_lower_difficulty">Сложность будет снижена</string>
     <string name="alert_message_notenoughmemory">Недостаточно памяти</string>
     <string name="alert_message_lowmemory">Меньше памяти, чем рекомендуется</string>
     <string name="yes">Да</string>
-    <string name="no">Не</string>
+    <string name="no">Нет</string>
     <string name="ok">ОК</string>
     <string name="megabytes">МБ</string>
     <string name="exit">Выход</string>
@@ -198,20 +198,20 @@
     <string name="menu_main">Главное меню</string>
         
     <string name="menu_colour_scheme">Цвета</string>
-    <string name="colour_scheme">Выбор Цветов</string>
-    <string name="colour_scheme_blue_dove">Синий Голубь</string>
-    <string name="colour_scheme_blue_petrol">Синий Петроль</string>
-    <string name="colour_scheme_green_warm">Теплый Зеленый</string>
-    <string name="colour_scheme_green_cool">Холодный Зеленый</string>
-    <string name="colour_scheme_red_warm">Теплый Красный</string>
-    <string name="colour_scheme_red_cool">Холодный Красный</string>
-    <string name="colour_scheme_violet_mauve">Лилово-Фиолетовый</string>
+    <string name="colour_scheme">Выбор цветов</string>
+    <string name="colour_scheme_blue_dove">Сизо-синий</string>
+    <string name="colour_scheme_blue_petrol">Синий петроль</string>
+    <string name="colour_scheme_green_warm">Тёплый зелёный</string>
+    <string name="colour_scheme_green_cool">Холодный зелёный</string>
+    <string name="colour_scheme_red_warm">Тёплый красный</string>
+    <string name="colour_scheme_red_cool">Холодный красный</string>
+    <string name="colour_scheme_violet_mauve">Лилово-фиолетовый</string>
     <string name="colour_scheme_gray">Серый</string>
     <string name="colour_scheme_brown">Коричневый</string>
-    <string name="colour_scheme_blue_sky_on_gray">Небесно-Голубой на сером фоне</string>
+    <string name="colour_scheme_blue_sky_on_gray">Небесно-голубой на сером</string>
 
     <string name="menu_difficulty">Сложность</string>
-    <string name="menu_difficulty_desc">Выбор Сложности</string>
+    <string name="menu_difficulty_desc">Выбор сложности</string>
     <string name="menu_difficulty_1">Уровень 1</string>
     <string name="menu_difficulty_2">Уровень 2</string>
     <string name="menu_difficulty_3">Уровень 3</string>
@@ -233,7 +233,7 @@
     <string name="menu_difficulty_19">Уровень 19</string>
     <string name="menu_difficulty_20">Уровень 20</string>
     
-    <string name="achievement_title_invite_3_friends">Пригласите 3 друзей</string>
+    <string name="achievement_title_invite_3_friends">Пригласите трёх друзей</string>
     <string name="achievement_title_stop_pieces">Остановите движущиеся картинки</string>
     <string name="achievement_title_change_colours">Попробуйте цвета</string>
     <string name="achievement_title_change_mode">Попробуйте режимы игры</string>
@@ -247,8 +247,33 @@
     <string name="achievement_desc_read_help">Вы знаете все возможности</string>
     <string name="achievement_desc_change_difficulty">Вы попробовали разные уровни сложности</string>
     
-    <string name="menu_privacy">Политика Конфиденциальности</string>
+    <string name="menu_privacy">Политика конфиденциальности</string>
     <string name="menu_eula">Лицензионное соглашение</string>
-    
-    
+    <string name="achievements_toast_new_achievement">Новое достижение: %1$s</string>
+    <string name="share_via">Поделиться через</string>
+    <string name="ads_toast_loading_ad">Загрузка рекламы … подождите.</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дня</item>
+        <item quantity="many">%1$d дней</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d очко</item>
+        <item quantity="few">%1$d очка</item>
+        <item quantity="many">%1$d очков</item>
+        <item quantity="other">%1$d очка</item>
+    </plurals>
+    <string name="label_current_value">Текущий: %1$s</string>
+    <string name="level_number">Уровень %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
+
 </resources>

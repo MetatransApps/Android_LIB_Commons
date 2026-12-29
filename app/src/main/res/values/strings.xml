@@ -48,7 +48,7 @@
     <string name="label_notsignedin">Signed Out</string>
     <string name="label_connecting">Connecting &#8230;</string>
     <string name="label_welcome">Welcome</string>
-    <string name="label_leaderboards_not_available">Leaderboards are not connected. SignIn required.</string>
+    <string name="label_leaderboards_not_available">Leaderboards are not connected. Sign-in required.</string>
     
     <string name="label_invite">Invite</string>
     <string name="label_moregames">More</string>
@@ -66,18 +66,18 @@
 	
 	<string name="app_bagaturchess_name">Bagatur Chess Engine</string>
     <string name="app_bagaturchess_name_paid">Bagatur Chess Engine</string>
-	<string name="app_bagaturchess_advertising1">Offline chess with 16 strengths levels</string>
+	<string name="app_bagaturchess_advertising1">Offline chess with 16 strength levels</string>
 	<string name="app_bagaturchess_advertising2">Play chess with Bagatur AI</string>
 
 	<string name="app_mafk_name">Math Kindergarten to 4th Grade</string>
 	<string name="app_mafk_name_paid">Math Kindergarten to 4th Grade</string>
 	<string name="app_mafk_advertising1">Play, Exercise and Learn</string>
-	<string name="app_mafk_advertising2">Counting, Shapes, Arithmetic, Rows</string>
+	<string name="app_mafk_advertising2">Counting, Shapes, Arithmetic, Sequences</string>
 	
 	<string name="app_ec_name">Stroop Effect Test</string>
 	<string name="app_ec_name_paid">Stroop Effect Test</string>
-	<string name="app_ec_advertising1">Play game with colors and words</string>
-	<string name="app_ec_advertising2">Demonstrates for You the Stroop Effect</string>
+	<string name="app_ec_advertising1">A game with colors and words</string>
+	<string name="app_ec_advertising2">Demonstrates the Stroop effect</string>
 	
 	<string name="app_mos_name">The Squirrel Maze</string>
 	<string name="app_mos_name_paid">The Squirrel Maze</string>
@@ -101,23 +101,23 @@
 	
 	<string name="app_wisconsin_name">Wisconsin Card Sorting Test (WCST)</string>
 	<string name="app_wisconsin_name_paid">Wisconsin Card Sorting Test (WCST)</string>
-	<string name="app_wisconsin_advertising1">Psychology and Psychological test</string>
+	<string name="app_wisconsin_advertising1">Card sorting and mental flexibility</string>
 	<string name="app_wisconsin_advertising2">Play with Wisconsin cards</string>
 
     <string name="app_mind_adaptivity_name">Mind Adaptivity Test Cards</string>
     <string name="app_mind_adaptivity_name_paid">Mind Adaptivity Test Cards</string>
-    <string name="app_mind_adaptivity_advertising1">Psychology and Psychological Test</string>
+    <string name="app_mind_adaptivity_advertising1">Card sorting and mental flexibility</string>
     <string name="app_mind_adaptivity_advertising2">Play with Mind Adaptivity Cards</string>
 
 	<string name="app_chessboardscanner_name">Chess Position Scanner</string>
 	<string name="app_chessboardscanner_name_paid">Chess Position Scanner</string>
-	<string name="app_chessboardscanner_advertising1">App which scans and analysis 2D boards</string>
-	<string name="app_chessboardscanner_advertising2">Capture from other screens and analyse</string>
+	<string name="app_chessboardscanner_advertising1">App that scans and analyzes 2D boards</string>
+	<string name="app_chessboardscanner_advertising2">Capture from other screens and analyze</string>
 
     <string name="app_words_de_for_bg_name">German Words for Bulgarians</string>
     <string name="app_words_de_for_bg_name_paid">German Words for Bulgarians</string>
-    <string name="app_words_de_for_bg_advertising1">Enrich Your passive Memory</string>
-    <string name="app_words_de_for_bg_advertising2">Affirm with Practice by Playing</string>
+    <string name="app_words_de_for_bg_advertising1">Expand your German vocabulary</string>
+    <string name="app_words_de_for_bg_advertising2">Practice German words through play</string>
 
     <string name="loading">Loading &#8230;</string>
     <string name="button_start">Start</string>
@@ -126,7 +126,7 @@
     <string name="scores">Scores</string>
     <string name="results">Results</string>
 
-    <string name="imissyou">I miss You</string>
+    <string name="imissyou">I miss you</string>
     <string name="playwithme">Play with me</string>
     
     <string name="button_menu">Menu</string>
@@ -165,21 +165,16 @@
     
     <string name="alert_title">Action alert</string>
     <string name="alert_message_newgame">New game?</string>
-    <string name="alert_message_newmove">Do you want to override the current sequence of moves starting from the current move?</string>
+    <string name="alert_message_newmove">Do you want to overwrite the moves after the current move?</string>
 
     <string name="alert_message_rateapp_needs_review">The app needs your rating</string>
-    <string name="alert_message_rateapp_long_text">\nRate the app now?
-        \n\nThis app needs a fair rating on the app store in order to compete with the other apps.
-        \n\nYou have use it for a while and you could give a valid rating, no matter if it is 5 stars or not.
-        \n\nThanks for your feedback!
-        \n
-    </string>
+    <string name="alert_message_rateapp_long_text">\nRate the app now?\n \n\nThis app needs a fair rating on the app store in order to compete with the other apps.\n \n\nYou have used it for a while and can give an honest rating, whether it is 5 stars or not.\n \n\nThanks for your feedback!\n \n\n</string>
     <string name="dont_ask_again">Don\'t ask again</string>
     <string name="not_now">Not now</string>
 
-    <string name="alert_message_lower_difficulty">The difficulty will be switched to lower level</string>
+    <string name="alert_message_lower_difficulty">The difficulty will be lowered</string>
     <string name="alert_message_notenoughmemory">Not enough memory</string>
-    <string name="alert_message_lowmemory">Low memory than recommended</string>
+    <string name="alert_message_lowmemory">Less memory than recommended</string>
     <string name="yes">Yes</string>
     <string name="no">No</string>
     <string name="ok">OK</string>
@@ -198,8 +193,8 @@
     
     <string name="menu_main">Main Menu</string>
         
-    <string name="menu_colour_scheme">Colours</string>
-    <string name="colour_scheme">Colours Selection</string>
+    <string name="menu_colour_scheme">Colors</string>
+    <string name="colour_scheme">Color Selection</string>
     <string name="colour_scheme_blue_dove">Blue Dove</string>
     <string name="colour_scheme_blue_petrol">Blue Petrol</string>
     <string name="colour_scheme_green_warm">Green Warm</string>
@@ -242,7 +237,7 @@
     <string name="achievement_title_change_difficulty">Experiment with the difficulty</string>
     
     <string name="achievement_desc_invite_3_friends">You shared the game with your friends</string>
-	<string name="achievement_desc_stop_pieces">You stoped the moving pictures</string>
+	<string name="achievement_desc_stop_pieces">You stopped the moving pictures</string>
     <string name="achievement_desc_change_colours">You tried the colors</string>
     <string name="achievement_desc_change_mode">You tried the playing modes</string>
     <string name="achievement_desc_read_help">You are aware of the full capabilities</string>
@@ -250,5 +245,25 @@
     
     <string name="menu_privacy">Privacy Policy</string>
     <string name="menu_eula">License Agreement</string>
-    
+    <string name="achievements_toast_new_achievement">New achievement: %1$s</string>
+    <string name="share_via">Share via</string>
+    <string name="ads_toast_loading_ad">Loading ad … please wait.</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d hour</item>
+        <item quantity="other">%1$d hours</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d point</item>
+        <item quantity="other">%1$d points</item>
+    </plurals>
+    <string name="label_current_value">Current: %1$s</string>
+    <string name="level_number">Level %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
+
 </resources>

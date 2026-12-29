@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 	
-    <string name="game_over">Fin Del Juego</string>
+    <string name="game_over">Fin del juego</string>
     
     <string name="achievements">Logros</string>
     <string name="achievement">Logro</string>
@@ -36,7 +36,7 @@
     <string name="new_stopads_title">Ver un vídeo</string>
     <string name="new_stopads_desc">Detener anuncios por un tiempo, si los hay (Beta)</string>
 
-    <string name="social_play_services_error">Servicios de Google Play no están disponibles.</string>
+    <string name="social_play_services_error">Los servicios de Google Play no están disponibles.</string>
     <string name="social_close">Cerrar</string>
     
     <string name="social_invite_invitationto">Invitación a</string>
@@ -48,81 +48,81 @@
     <string name="label_noconnection">Sin conexión</string>
     <string name="label_notsignedin">Sesión cerrada</string>
     <string name="label_connecting">Conectando &#8230;</string>
-    <string name="label_welcome">Bienvenida</string>
+    <string name="label_welcome">Te damos la bienvenida</string>
     <string name="label_leaderboards_not_available">Las clasificaciones no están conectadas. Inicia sesión.</string>
     
     <string name="label_invite">Invitar</string>
-    <string name="label_moregames">Más Juegos</string>
+    <string name="label_moregames">Más juegos</string>
     <string name="label_installed">Instalado</string>
     
     <string name="label_advertising_free_1">Anuncio</string>
-    <string name="label_advertising_free_2">Con Anuncios</string>
+    <string name="label_advertising_free_2">Con anuncios</string>
     <string name="label_advertising_paid_1">Anuncio</string>
-    <string name="label_advertising_paid_2">Sin Anuncios</string>
+    <string name="label_advertising_paid_2">Sin anuncios</string>
 
     <string name="app_cafk_name">Ajedrez de Niños a Grandes Maestros</string>
     <string name="app_cafk_name_paid">Ajedrez de Niños a Grandes Maestros</string>
-	<string name="app_cafk_advertising1">Juega al Ajedrez y Aprende. Diviértete</string>
-	<string name="app_cafk_advertising2">De Jardín de Infancia a Gran Maestro de ajedrez</string>
+	<string name="app_cafk_advertising1">Juega al ajedrez y aprende. Diviértete</string>
+	<string name="app_cafk_advertising2">Ajedrez desde el jardín de infancia hasta gran maestro</string>
 
 	<string name="app_bagaturchess_name">Motor de Ajedrez Bagatur</string>
     <string name="app_bagaturchess_name_paid">Motor de Ajedrez Bagatur</string>
-	<string name="app_bagaturchess_advertising1">Ajedrez Sin Conexión con 16 Niveles de Fuerza</string>
-	<string name="app_bagaturchess_advertising2">Juega al Ajedrez con Bagatur AI</string>
+	<string name="app_bagaturchess_advertising1">Ajedrez sin conexión con 16 niveles de fuerza</string>
+	<string name="app_bagaturchess_advertising2">Juega al ajedrez con la IA Bagatur</string>
 
 	<string name="app_mafk_name">Matemáticas de Jardín de Infantes a cuarto grado</string>
 	<string name="app_mafk_name_paid">Matemáticas de Jardín de Infantes a cuarto grado</string>
-	<string name="app_mafk_advertising1">Juega, Practica y Aprende</string>
-	<string name="app_mafk_advertising2">Contar, Formas, Aritmética, Series</string>
+	<string name="app_mafk_advertising1">Juega, practica y aprende</string>
+	<string name="app_mafk_advertising2">Contar, formas, aritmética, series</string>
 	
 	<string name="app_ec_name">Prueba de Desafío del Efecto Stroop</string>
 	<string name="app_ec_name_paid">Prueba de Desafío del Efecto Stroop</string>
-	<string name="app_ec_advertising1">Juega con Colores y Palabras</string>
-	<string name="app_ec_advertising2">Te Demuestra el Efecto Stroop</string>
+	<string name="app_ec_advertising1">Un juego con colores y palabras</string>
+	<string name="app_ec_advertising2">Te muestra el efecto Stroop</string>
 	
 	<string name="app_mos_name">El Laberinto de la Ardilla 2D</string>
 	<string name="app_mos_name_paid">El Laberinto de la Ardilla 2D (Sin Anuncios)</string>
-	<string name="app_mos_advertising1">Ayuda a la Ardilla</string>
-	<string name="app_mos_advertising2">Laberinto diferente cada vez</string>
+	<string name="app_mos_advertising1">Ayuda a la ardilla</string>
+	<string name="app_mos_advertising2">Un laberinto diferente cada vez</string>
 
     <string name="app_mod_name">El Laberinto de los Dinosaurios 2D</string>
     <string name="app_mod_name_paid">El Laberinto de los Dinosaurios 2D (Sin Anuncios)</string>
-    <string name="app_mod_advertising1">Ayuda al Dinosaurio</string>
-    <string name="app_mod_advertising2">Laberinto diferente cada vez</string>
+    <string name="app_mod_advertising1">Ayuda al dinosaurio</string>
+    <string name="app_mod_advertising2">Un laberinto diferente cada vez</string>
 
 	<string name="app_stb_name">Tirador de Globos sin Parar</string>
 	<string name="app_stb_name_paid">Tirador de Globos sin Parar</string>
-	<string name="app_stb_advertising1">Juego simple para Niños y Adultos</string>
-	<string name="app_stb_advertising2">Tirador de Globos Voladores</string>
+	<string name="app_stb_advertising1">Juego sencillo para niños y adultos</string>
+	<string name="app_stb_advertising2">Dispara a los globos voladores</string>
 
-	<string name="app_gravity_name">Dedo de Fuerza de Gravedad 137</string>
-	<string name="app_gravity_name_paid">Dedo de Fuerza de Gravedad 137</string>
-	<string name="app_gravity_advertising1">Juega con las órbitas de los Asteroides</string>
-	<string name="app_gravity_advertising2">Demuestra la Gravedad en el Espacio</string>
+	<string name="app_gravity_name">Fuerza de Gravedad</string>
+	<string name="app_gravity_name_paid">Fuerza de Gravedad</string>
+	<string name="app_gravity_advertising1">Juega con las órbitas de los asteroides</string>
+	<string name="app_gravity_advertising2">Muestra la gravedad en el espacio</string>
 
     <string name="app_wisconsin_name">Prueba de Wisconsin (WCST)</string>
-    <string name="app_wisconsin_name_paid">Prueba de Wisconsin (WCST</string>
-    <string name="app_wisconsin_advertising1">Psicología y Prueba Psicológica</string>
-    <string name="app_wisconsin_advertising2">Juega con Cartas de Wisconsin</string>
+    <string name="app_wisconsin_name_paid">Prueba de Wisconsin (WCST)</string>
+    <string name="app_wisconsin_advertising1">Clasificación de cartas y flexibilidad mental</string>
+    <string name="app_wisconsin_advertising2">Juega con las cartas de Wisconsin</string>
 
     <string name="app_mind_adaptivity_name">Tarjetas de Prueba de Adaptabilidad Mental</string>
     <string name="app_mind_adaptivity_name_paid">Tarjetas de Prueba de Adaptabilidad Mental</string>
-    <string name="app_mind_adaptivity_advertising1">Psicología y Pruebas Psicológicas</string>
-    <string name="app_mind_adaptivity_advertising2">Juega con tarjetas de adaptabilidad mental</string>
+    <string name="app_mind_adaptivity_advertising1">Clasificación de cartas y flexibilidad mental</string>
+    <string name="app_mind_adaptivity_advertising2">Juega con las cartas Mind Adaptivity</string>
 
     <string name="app_chessboardscanner_name">Escáner de Posición de Ajedrez</string>
     <string name="app_chessboardscanner_name_paid">Escáner de Posición de Ajedrez</string>
-    <string name="app_chessboardscanner_advertising1">Aplicación que Escanea y Analiza Tableros 2D</string>
-    <string name="app_chessboardscanner_advertising2">Captura otras Pantallas y Analiza</string>
-    <string name="app_words_de_for_bg_advertising1">Para hablantes de búlgaro: enriquece tu memoria pasiva</string>
-    <string name="app_words_de_for_bg_advertising2">Para hablantes de búlgaro: refuerza con la práctica jugando</string>
+    <string name="app_chessboardscanner_advertising1">Aplicación que escanea y analiza tableros 2D</string>
+    <string name="app_chessboardscanner_advertising2">Captura otras pantallas y analiza</string>
+    <string name="app_words_de_for_bg_advertising1">Para hablantes de búlgaro: amplía tu vocabulario alemán</string>
+    <string name="app_words_de_for_bg_advertising2">Practica palabras en alemán jugando</string>
 
     <string name="loading">Cargando &#8230;</string>
     <string name="button_start">Empezar</string>
     
-    <string name="scores">Puntajes</string>
+    <string name="scores">Puntuaciones</string>
     <string name="results">Resultados</string>
-    <string name="youhave">Usted tiene</string>
+    <string name="youhave">Tienes</string>
     
     <string name="imissyou">Te echo de menos</string>
     <string name="playwithme">Juega conmigo</string>
@@ -156,23 +156,18 @@
 
     <string name="description">Descripción</string>
     <string name="metatransapps">Metatrans Apps</string>
-    <string name="company_home_online">Sitio web de la Empresa</string>
-    <string name="company_home_offline">Sitio web de la Empresa - Desconectado</string>
-    <string name="buy_title">Versión de Pago</string>
+    <string name="company_home_online">Sitio web de la empresa</string>
+    <string name="company_home_offline">Sitio web de la empresa (sin conexión)</string>
+    <string name="buy_title">Versión de pago</string>
     <string name="buy_desc">Sin anuncios</string>
     
-    <string name="alert_title">Advertencia antes de la acción</string>
+    <string name="alert_title">Atención</string>
     <string name="alert_message_newgame">¿Nueva partida?</string>
     <string name="alert_message_newmove">¿Quieres sobrescribir la secuencia actual de jugadas a partir de la jugada actual?</string>
 
     <string name="alert_message_rateapp_needs_review">La aplicación necesita tu calificación</string>
-    <string name="alert_message_rateapp_long_text">\n¿Calificar la aplicación ahora?
-        \n\nEsta aplicación necesita una calificación justa en la tienda de aplicaciones para poder competir con las otras aplicaciones.
-        \n\nLo has usado por un tiempo y podrías dar una calificación válida, sin importar si son 5 estrellas o no.
-        \n\n¡Gracias por tus comentarios!
-        \n
-    </string>
-    <string name="dont_ask_again">No vuelvas a preguntar</string>
+    <string name="alert_message_rateapp_long_text">\n¿Calificar la aplicación ahora?\n \n\nEsta aplicación necesita una calificación justa en la tienda de aplicaciones para poder competir con las otras aplicaciones.\n \n\nLa has usado durante un tiempo y puedes dar una calificación fundada, sean 5 estrellas o no.\n \n\n¡Gracias por tus comentarios!\n \n\n</string>
+    <string name="dont_ask_again">No volver a preguntar</string>
     <string name="not_now">Ahora no</string>
 
     <string name="alert_message_lower_difficulty">La dificultad se reducirá</string>
@@ -194,11 +189,11 @@
     
     <string name="label_current">Actual</string>
         
-    <string name="menu_main">Menú Principal</string>
+    <string name="menu_main">Menú principal</string>
 
     <string name="menu_colour_scheme">Colores</string>
     <string name="colour_scheme">Selección de colores</string>
-    <string name="colour_scheme_blue_dove">Paloma azul</string>
+    <string name="colour_scheme_blue_dove">Azul paloma</string>
     <string name="colour_scheme_blue_petrol">Azul petróleo</string>
     <string name="colour_scheme_green_warm">Verde cálido</string>
     <string name="colour_scheme_green_cool">Verde frío</string>
@@ -207,7 +202,7 @@
     <string name="colour_scheme_violet_mauve">Violeta malva</string>
     <string name="colour_scheme_gray">Gris</string>
     <string name="colour_scheme_brown">Marrón</string>
-    <string name="colour_scheme_blue_sky_on_gray">Cielo Azul sobre gris</string>
+    <string name="colour_scheme_blue_sky_on_gray">Azul cielo sobre gris</string>
 
     <string name="menu_difficulty">Dificultad</string>
     <string name="menu_difficulty_desc">Elección de dificultad</string>
@@ -233,7 +228,7 @@
     <string name="menu_difficulty_20">Nivel 20</string>
     
     <string name="achievement_title_invite_3_friends">Invita a 3 amigos</string>
-    <string name="achievement_title_stop_pieces">Detener las imágenes en movimiento</string>
+    <string name="achievement_title_stop_pieces">Detén las imágenes en movimiento</string>
     <string name="achievement_title_change_colours">Prueba los colores</string>
     <string name="achievement_title_change_mode">Prueba los modos de juego</string>
     <string name="achievement_title_read_help">Lee el manual de ayuda</string>
@@ -248,5 +243,28 @@
     
     <string name="menu_privacy">Política de privacidad</string>
     <string name="menu_eula">Contrato de licencia</string>
-    
+    <string name="achievements_toast_new_achievement">Nuevo logro: %1$s</string>
+    <string name="share_via">Compartir con</string>
+    <string name="ads_toast_loading_ad">Cargando anuncio … espera, por favor.</string>
+    <string name="unlock_wait_days_hours">%1$s y %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d día</item>
+        <item quantity="many">%1$d de días</item>
+        <item quantity="other">%1$d días</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="many">%1$d de horas</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d punto</item>
+        <item quantity="many">%1$d de puntos</item>
+        <item quantity="other">%1$d puntos</item>
+    </plurals>
+    <string name="label_current_value">Actual: %1$s</string>
+    <string name="level_number">Nivel %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
+
 </resources>

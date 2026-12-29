@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Tirez sur les ballons volants</string>
     <string name="app_gravity_advertising1">Jouez avec les orbites des astéroïdes</string>
     <string name="app_gravity_advertising2">Montre la gravité dans l’espace</string>
-    <string name="app_wisconsin_advertising1">Psychologie et test psychologique</string>
+    <string name="app_wisconsin_advertising1">Tri de cartes et flexibilité mentale</string>
     <string name="app_wisconsin_advertising2">Jouez avec les cartes du Wisconsin</string>
-    <string name="app_mind_adaptivity_advertising1">Psychologie et test psychologique</string>
+    <string name="app_mind_adaptivity_advertising1">Tri de cartes et flexibilité mentale</string>
     <string name="app_mind_adaptivity_advertising2">Jouez avec les cartes Mind Adaptivity</string>
-    <string name="app_chessboardscanner_advertising1">Application qui scanne et analyse des plateaux 2D</string>
+    <string name="app_chessboardscanner_advertising1">Application qui scanne et analyse des échiquiers 2D</string>
     <string name="app_chessboardscanner_advertising2">Capturez d’autres écrans et analysez</string>
-    <string name="app_words_de_for_bg_advertising1">Pour bulgarophones : enrichissez votre mémoire passive</string>
-    <string name="app_words_de_for_bg_advertising2">Pour bulgarophones : consolidez en jouant</string>
+    <string name="app_words_de_for_bg_advertising1">Pour bulgarophones : enrichissez votre vocabulaire allemand</string>
+    <string name="app_words_de_for_bg_advertising2">Pratiquez les mots allemands en jouant</string>
     <string name="loading">Chargement &#8230;</string>
     <string name="button_start">Démarrer</string>
     <string name="scores">Scores</string>
@@ -171,5 +171,28 @@
     <string name="achievement_desc_change_difficulty">Vous avez essayé différents niveaux de difficulté</string>
     <string name="menu_privacy">Politique de confidentialité</string>
     <string name="menu_eula">Contrat de licence</string>
+    <string name="achievements_toast_new_achievement">Nouveau succès : %1$s</string>
+    <string name="share_via">Partager via</string>
+    <string name="ads_toast_loading_ad">Chargement de la publicité … veuillez patienter.</string>
+    <string name="unlock_wait_days_hours">%1$s et %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d jour</item>
+        <item quantity="many">%1$d de jours</item>
+        <item quantity="other">%1$d jours</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d heure</item>
+        <item quantity="many">%1$d d’heures</item>
+        <item quantity="other">%1$d heures</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d point</item>
+        <item quantity="many">%1$d de points</item>
+        <item quantity="other">%1$d points</item>
+    </plurals>
+    <string name="label_current_value">Actuel : %1$s</string>
+    <string name="level_number">Niveau %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

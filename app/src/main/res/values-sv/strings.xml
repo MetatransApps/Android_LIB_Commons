@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Skjut de flygande ballongerna</string>
     <string name="app_gravity_advertising1">Lek med asteroidernas banor</string>
     <string name="app_gravity_advertising2">Visar gravitationen i rymden</string>
-    <string name="app_wisconsin_advertising1">Psykologi och psykologiskt test</string>
+    <string name="app_wisconsin_advertising1">Kortsortering och mental flexibilitet</string>
     <string name="app_wisconsin_advertising2">Spela med Wisconsin-kort</string>
-    <string name="app_mind_adaptivity_advertising1">Psykologi och psykologiskt test</string>
+    <string name="app_mind_adaptivity_advertising1">Kortsortering och mental flexibilitet</string>
     <string name="app_mind_adaptivity_advertising2">Spela med Mind Adaptivity-kort</string>
     <string name="app_chessboardscanner_advertising1">App som skannar och analyserar 2D-brädor</string>
     <string name="app_chessboardscanner_advertising2">Fånga från andra skärmar och analysera</string>
-    <string name="app_words_de_for_bg_advertising1">För bulgarisktalande: berika ditt passiva minne</string>
-    <string name="app_words_de_for_bg_advertising2">För bulgarisktalande: befäst genom att spela</string>
+    <string name="app_words_de_for_bg_advertising1">För bulgarisktalande: utöka ditt tyska ordförråd</string>
+    <string name="app_words_de_for_bg_advertising2">Öva tyska ord genom att spela</string>
     <string name="loading">Läser in &#8230;</string>
     <string name="button_start">Starta</string>
     <string name="scores">Poäng</string>
@@ -171,5 +171,25 @@
     <string name="achievement_desc_change_difficulty">Du provade olika svårighetsgrader</string>
     <string name="menu_privacy">Integritetspolicy</string>
     <string name="menu_eula">Licensavtal</string>
+    <string name="achievements_toast_new_achievement">Ny prestation: %1$s</string>
+    <string name="share_via">Dela via</string>
+    <string name="ads_toast_loading_ad">Läser in annons … vänta.</string>
+    <string name="unlock_wait_days_hours">%1$s och %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagar</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d timme</item>
+        <item quantity="other">%1$d timmar</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d poäng</item>
+        <item quantity="other">%1$d poäng</item>
+    </plurals>
+    <string name="label_current_value">Aktuell: %1$s</string>
+    <string name="level_number">Nivå %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

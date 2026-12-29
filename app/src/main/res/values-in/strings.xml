@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Tembak balon yang beterbangan</string>
     <string name="app_gravity_advertising1">Bermain dengan orbit asteroid</string>
     <string name="app_gravity_advertising2">Menunjukkan gravitasi di luar angkasa</string>
-    <string name="app_wisconsin_advertising1">Psikologi dan tes psikologi</string>
+    <string name="app_wisconsin_advertising1">Menyortir kartu dan kelenturan berpikir</string>
     <string name="app_wisconsin_advertising2">Bermain dengan kartu Wisconsin</string>
-    <string name="app_mind_adaptivity_advertising1">Psikologi dan tes psikologi</string>
+    <string name="app_mind_adaptivity_advertising1">Menyortir kartu dan kelenturan berpikir</string>
     <string name="app_mind_adaptivity_advertising2">Bermain dengan kartu Mind Adaptivity</string>
     <string name="app_chessboardscanner_advertising1">Aplikasi yang memindai dan menganalisis papan 2D</string>
     <string name="app_chessboardscanner_advertising2">Tangkap dari layar lain dan analisis</string>
-    <string name="app_words_de_for_bg_advertising1">Untuk penutur bahasa Bulgaria: perkaya memori pasif Anda</string>
-    <string name="app_words_de_for_bg_advertising2">Untuk penutur bahasa Bulgaria: mantapkan sambil bermain</string>
+    <string name="app_words_de_for_bg_advertising1">Untuk penutur bahasa Bulgaria: perluas kosakata Jerman Anda</string>
+    <string name="app_words_de_for_bg_advertising2">Latih kata-kata Jerman sambil bermain</string>
     <string name="loading">Memuat &#8230;</string>
     <string name="button_start">Mulai</string>
     <string name="scores">Skor</string>
@@ -171,5 +171,22 @@
     <string name="achievement_desc_change_difficulty">Anda mencoba berbagai tingkat kesulitan</string>
     <string name="menu_privacy">Kebijakan Privasi</string>
     <string name="menu_eula">Perjanjian Lisensi</string>
+    <string name="achievements_toast_new_achievement">Pencapaian baru: %1$s</string>
+    <string name="share_via">Bagikan melalui</string>
+    <string name="ads_toast_loading_ad">Memuat iklan … harap tunggu.</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="other">%1$d poin</item>
+    </plurals>
+    <string name="label_current_value">Saat ini: %1$s</string>
+    <string name="level_number">Level %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

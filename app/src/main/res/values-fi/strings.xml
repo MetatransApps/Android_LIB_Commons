@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Ammu lentäviä ilmapalloja</string>
     <string name="app_gravity_advertising1">Leiki asteroidien radoilla</string>
     <string name="app_gravity_advertising2">Näyttää painovoiman avaruudessa</string>
-    <string name="app_wisconsin_advertising1">Psykologia ja psykologinen testi</string>
+    <string name="app_wisconsin_advertising1">Korttien lajittelu ja ajattelun joustavuus</string>
     <string name="app_wisconsin_advertising2">Pelaa Wisconsin-korteilla</string>
-    <string name="app_mind_adaptivity_advertising1">Psykologia ja psykologinen testi</string>
+    <string name="app_mind_adaptivity_advertising1">Korttien lajittelu ja ajattelun joustavuus</string>
     <string name="app_mind_adaptivity_advertising2">Pelaa Mind Adaptivity -korteilla</string>
     <string name="app_chessboardscanner_advertising1">Sovellus, joka skannaa ja analysoi 2D-lautoja</string>
     <string name="app_chessboardscanner_advertising2">Kaappaa muilta näytöiltä ja analysoi</string>
-    <string name="app_words_de_for_bg_advertising1">Bulgariaa puhuville: rikasta passiivista muistiasi</string>
-    <string name="app_words_de_for_bg_advertising2">Bulgariaa puhuville: vahvista pelaamalla</string>
+    <string name="app_words_de_for_bg_advertising1">Bulgariaa puhuville: laajenna saksan sanavarastoasi</string>
+    <string name="app_words_de_for_bg_advertising2">Harjoittele saksan sanoja pelaamalla</string>
     <string name="loading">Ladataan &#8230;</string>
     <string name="button_start">Aloita</string>
     <string name="scores">Pisteet</string>
@@ -171,5 +171,25 @@
     <string name="achievement_desc_change_difficulty">Kokeilit eri vaikeustasoja</string>
     <string name="menu_privacy">Tietosuojakäytäntö</string>
     <string name="menu_eula">Käyttöoikeussopimus</string>
+    <string name="achievements_toast_new_achievement">Uusi saavutus: %1$s</string>
+    <string name="share_via">Jaa sovelluksella</string>
+    <string name="ads_toast_loading_ad">Ladataan mainosta … odota hetki.</string>
+    <string name="unlock_wait_days_hours">%1$s ja %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d päivä</item>
+        <item quantity="other">%1$d päivää</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d tunti</item>
+        <item quantity="other">%1$d tuntia</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d piste</item>
+        <item quantity="other">%1$d pistettä</item>
+    </plurals>
+    <string name="label_current_value">Nykyinen: %1$s</string>
+    <string name="level_number">Taso %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

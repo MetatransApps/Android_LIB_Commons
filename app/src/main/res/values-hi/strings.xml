@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">उड़ते गुब्बारों पर निशाना लगाएँ</string>
     <string name="app_gravity_advertising1">क्षुद्रग्रहों की कक्षाओं से खेलें</string>
     <string name="app_gravity_advertising2">अंतरिक्ष में गुरुत्वाकर्षण दिखाता है</string>
-    <string name="app_wisconsin_advertising1">मनोविज्ञान और मनोवैज्ञानिक टेस्ट</string>
+    <string name="app_wisconsin_advertising1">कार्ड छँटाई और मानसिक लचीलापन</string>
     <string name="app_wisconsin_advertising2">विस्कॉन्सिन कार्ड से खेलें</string>
-    <string name="app_mind_adaptivity_advertising1">मनोविज्ञान और मनोवैज्ञानिक टेस्ट</string>
+    <string name="app_mind_adaptivity_advertising1">कार्ड छँटाई और मानसिक लचीलापन</string>
     <string name="app_mind_adaptivity_advertising2">Mind Adaptivity कार्ड से खेलें</string>
     <string name="app_chessboardscanner_advertising1">2D बोर्ड स्कैन और विश्लेषण करने वाला ऐप</string>
     <string name="app_chessboardscanner_advertising2">दूसरी स्क्रीन से कैप्चर करें और विश्लेषण करें</string>
-    <string name="app_words_de_for_bg_advertising1">बुल्गारियाई भाषियों के लिए: अपनी निष्क्रिय स्मृति समृद्ध करें</string>
-    <string name="app_words_de_for_bg_advertising2">बुल्गारियाई भाषियों के लिए: खेलते हुए अभ्यास पक्का करें</string>
+    <string name="app_words_de_for_bg_advertising1">बुल्गारियाई भाषियों के लिए: अपनी जर्मन शब्दावली बढ़ाएँ</string>
+    <string name="app_words_de_for_bg_advertising2">खेल-खेल में जर्मन शब्दों का अभ्यास करें</string>
     <string name="loading">लोड हो रहा है &#8230;</string>
     <string name="button_start">शुरू करें</string>
     <string name="scores">स्कोर</string>
@@ -171,5 +171,25 @@
     <string name="achievement_desc_change_difficulty">अलग-अलग कठिनाई स्तर आज़माए गए</string>
     <string name="menu_privacy">निजता नीति</string>
     <string name="menu_eula">लाइसेंस अनुबंध</string>
+    <string name="achievements_toast_new_achievement">नई उपलब्धि: %1$s</string>
+    <string name="share_via">इसके ज़रिए शेयर करें</string>
+    <string name="ads_toast_loading_ad">विज्ञापन लोड हो रहा है … कृपया प्रतीक्षा करें।</string>
+    <string name="unlock_wait_days_hours">%1$s %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d दिन</item>
+        <item quantity="other">%1$d दिन</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d घंटा</item>
+        <item quantity="other">%1$d घंटे</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d अंक</item>
+        <item quantity="other">%1$d अंक</item>
+    </plurals>
+    <string name="label_current_value">मौजूदा: %1$s</string>
+    <string name="level_number">लेवल %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>

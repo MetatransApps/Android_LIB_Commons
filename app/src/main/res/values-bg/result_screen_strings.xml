@@ -4,12 +4,12 @@
     <string name="label_time">Време</string>
     <string name="label_incorrect">Грешни</string>
     <string name="label_correct">Верни</string>
-    <string name="label_best">Най-Добър</string>
+    <string name="label_best">Най-добър</string>
     <string name="label_your">Последен</string>
     <string name="label_result_outcome">Резултат</string>
-    <string name="label_result_status_newrecord">Нов Рекорд</string>
-    <string name="label_result_status_allcorrect">Всичко Вярно</string>
-    <string name="label_result_status_youfinished">Вие Приключихте</string>
-    <string name="label_result_info">Резултати Записани на това Устройство</string>
+    <string name="label_result_status_newrecord">Нов рекорд</string>
+    <string name="label_result_status_allcorrect">Всичко е вярно</string>
+    <string name="label_result_status_youfinished">Приключихте</string>
+    <string name="label_result_info">Резултатите са записани на това устройство</string>
     
 </resources>

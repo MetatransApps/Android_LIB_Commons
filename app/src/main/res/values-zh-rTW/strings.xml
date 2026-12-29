@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">射擊飛行的氣球</string>
     <string name="app_gravity_advertising1">玩轉小行星軌道</string>
     <string name="app_gravity_advertising2">示範太空中的重力</string>
-    <string name="app_wisconsin_advertising1">心理學與心理測驗</string>
+    <string name="app_wisconsin_advertising1">卡片分類與思維靈活性</string>
     <string name="app_wisconsin_advertising2">玩威斯康辛卡片</string>
-    <string name="app_mind_adaptivity_advertising1">心理學與心理測驗</string>
+    <string name="app_mind_adaptivity_advertising1">卡片分類與思維靈活性</string>
     <string name="app_mind_adaptivity_advertising2">玩 Mind Adaptivity 卡片</string>
     <string name="app_chessboardscanner_advertising1">掃描並分析 2D 棋盤的應用程式</string>
     <string name="app_chessboardscanner_advertising2">從其他螢幕擷取並分析</string>
-    <string name="app_words_de_for_bg_advertising1">適合保加利亞語使用者：豐富你的被動記憶</string>
-    <string name="app_words_de_for_bg_advertising2">適合保加利亞語使用者：在遊戲中鞏固</string>
+    <string name="app_words_de_for_bg_advertising1">適合保加利亞語使用者：擴充德語詞彙</string>
+    <string name="app_words_de_for_bg_advertising2">在遊戲中練習德語單字</string>
     <string name="loading">載入中&#8230;</string>
     <string name="button_start">開始</string>
     <string name="scores">分數</string>
@@ -171,5 +171,22 @@
     <string name="achievement_desc_change_difficulty">你嘗試了不同的難度等級</string>
     <string name="menu_privacy">隱私權政策</string>
     <string name="menu_eula">授權合約</string>
+    <string name="achievements_toast_new_achievement">新成就：%1$s</string>
+    <string name="share_via">分享方式</string>
+    <string name="ads_toast_loading_ad">廣告載入中… 請稍候。</string>
+    <string name="unlock_wait_days_hours">%1$s%2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="other">%1$d 小時</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="other">%1$d 分</item>
+    </plurals>
+    <string name="label_current_value">目前：%1$s</string>
+    <string name="level_number">關卡 %1$d</string>
+    <string name="level_name_with_details">%1$s（%2$s）</string>
 
 </resources>

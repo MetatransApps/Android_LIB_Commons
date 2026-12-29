@@ -129,7 +129,7 @@ public abstract class View_Social_SignIn_Base extends View implements OnTouchLis
 					);
 			
 			textarea_welcome = new TextArea(rectangle_text,
-					"  " + "No connection with the server" + "  ",
+					"  " + getContext().getString(org.metatrans.commons.R.string.label_noconnection) + "  ",
 					coloursCfg.getColour_Square_Black(),
 					coloursCfg.getColour_Square_ValidSelection()
 					);

@@ -2,18 +2,18 @@
 <resources>
 
     <string name="unlock_level_question">Comment débloquer ?</string>
-    <string name="unlock_level_collect_stars">Récolte 3 étoiles au niveau %1$d</string>
-    <string name="unlock_level_wait">Attends %1$s</string>
+    <string name="unlock_level_collect_stars">Récoltez 3 étoiles au niveau %1$d</string>
+    <string name="unlock_level_wait">Attendez %1$s</string>
     <string name="social_invite_subject">Invitation à %1$s</string>
-    <string name="social_invite_message">%1$s est vraiment sympa. Découvre-le.</string>
+    <string name="social_invite_message">%1$s est vraiment sympa. Découvrez-le.</string>
     <string name="or">ou</string>
-    <string name="youhave">Tu as</string>
+    <string name="youhave">Vous avez</string>
     <string name="reward_earned">Récompense obtenue</string>
 
     <plurals name="achievement_make_steps">
-        <item quantity="one">Fais %1$d pas</item>
-        <item quantity="many">Fais %1$d pas</item>
-        <item quantity="other">Fais %1$d pas</item>
+        <item quantity="one">Faites %1$d pas</item>
+        <item quantity="many">Faites %1$d pas</item>
+        <item quantity="other">Faites %1$d pas</item>
     </plurals>
 
 </resources>

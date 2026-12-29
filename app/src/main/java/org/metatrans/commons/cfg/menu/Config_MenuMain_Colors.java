@@ -32,7 +32,7 @@ public class Config_MenuMain_Colors extends Config_MenuMain_Base {
 	
 	@Override
 	public String getDescription_String() {
-		return Application_Base.getInstance().getString(R.string.label_current) + ": " + Application_Base.getInstance().getString(ConfigurationUtils_Colours.getConfigByID(Application_Base.getInstance().getUserSettings().uiColoursID).getName());
+		return Application_Base.getInstance().getString(R.string.label_current_value, Application_Base.getInstance().getString(ConfigurationUtils_Colours.getConfigByID(Application_Base.getInstance().getUserSettings().uiColoursID).getName()));
 	}
 	
 	@Override

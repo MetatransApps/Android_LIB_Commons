@@ -54,14 +54,14 @@
     <string name="app_stb_advertising2">Spara ai palloncini volanti</string>
     <string name="app_gravity_advertising1">Gioca con le orbite degli asteroidi</string>
     <string name="app_gravity_advertising2">Mostra la gravità nello spazio</string>
-    <string name="app_wisconsin_advertising1">Psicologia e test psicologico</string>
+    <string name="app_wisconsin_advertising1">Ordinamento di carte e flessibilità mentale</string>
     <string name="app_wisconsin_advertising2">Gioca con le carte del Wisconsin</string>
-    <string name="app_mind_adaptivity_advertising1">Psicologia e test psicologico</string>
+    <string name="app_mind_adaptivity_advertising1">Ordinamento di carte e flessibilità mentale</string>
     <string name="app_mind_adaptivity_advertising2">Gioca con le carte Mind Adaptivity</string>
     <string name="app_chessboardscanner_advertising1">App che scansiona e analizza scacchiere 2D</string>
     <string name="app_chessboardscanner_advertising2">Acquisisci da altri schermi e analizza</string>
-    <string name="app_words_de_for_bg_advertising1">Per chi parla bulgaro: arricchisci la memoria passiva</string>
-    <string name="app_words_de_for_bg_advertising2">Per chi parla bulgaro: consolida giocando</string>
+    <string name="app_words_de_for_bg_advertising1">Per chi parla bulgaro: amplia il lessico tedesco</string>
+    <string name="app_words_de_for_bg_advertising2">Esercitati con le parole tedesche giocando</string>
     <string name="loading">Caricamento &#8230;</string>
     <string name="button_start">Inizia</string>
     <string name="scores">Punteggi</string>
@@ -171,5 +171,28 @@
     <string name="achievement_desc_change_difficulty">Hai provato diversi livelli di difficoltà</string>
     <string name="menu_privacy">Informativa sulla privacy</string>
     <string name="menu_eula">Contratto di licenza</string>
+    <string name="achievements_toast_new_achievement">Nuovo obiettivo: %1$s</string>
+    <string name="share_via">Condividi tramite</string>
+    <string name="ads_toast_loading_ad">Caricamento annuncio … attendi.</string>
+    <string name="unlock_wait_days_hours">%1$s e %2$s</string>
+    <string name="achievements_progress_points">%1$d / %2$d  (%1$d * %3$s = %4$s)</string>
+    <plurals name="unlock_wait_days">
+        <item quantity="one">%1$d giorno</item>
+        <item quantity="many">%1$d di giorni</item>
+        <item quantity="other">%1$d giorni</item>
+    </plurals>
+    <plurals name="unlock_wait_hours">
+        <item quantity="one">%1$d ora</item>
+        <item quantity="many">%1$d di ore</item>
+        <item quantity="other">%1$d ore</item>
+    </plurals>
+    <plurals name="achievements_points">
+        <item quantity="one">%1$d punto</item>
+        <item quantity="many">%1$d di punti</item>
+        <item quantity="other">%1$d punti</item>
+    </plurals>
+    <string name="label_current_value">Attuale: %1$s</string>
+    <string name="level_number">Livello %1$d</string>
+    <string name="level_name_with_details">%1$s (%2$s)</string>
 
 </resources>
